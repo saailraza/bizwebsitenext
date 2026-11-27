@@ -326,5 +326,27 @@ nav a:after{left:9px;right:9px}
 .blogg .card.hide{display:none}
 
 /* BIZEASE DESK header dropdown */
-.hdesk{position:relative}.hdesk .dm{left:auto;right:0}
-@media(max-width:1240px){.hdesk .dm{display:none!important}}
+.hdesk{position:relative}
+.hdesk .dm.dkm{display:block;visibility:hidden;opacity:0;transform:translateY(10px) scale(.98);transform-origin:top right;transition:opacity .22s ease,transform .22s ease,visibility 0s linear .22s;left:auto;right:0;top:calc(100% + 10px);min-width:330px;padding:10px;border-radius:18px;border:1px solid var(--line);background:var(--card);box-shadow:0 26px 60px rgba(11,36,23,.22),0 2px 0 var(--acc) inset}
+.hdesk .dm.dkm:before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.hdesk:hover .dm.dkm,.hdesk:has(:focus-visible) .dm.dkm{visibility:visible;opacity:1;transform:none;transition-delay:0s}
+@media(min-width:1241px){.hdesk.shut .dm.dkm{visibility:hidden!important;opacity:0!important}}
+@media(max-width:1240px){.hdesk .dm.dkm{display:none!important}}
+.dkm-top{padding:10px 12px 12px;border-bottom:1px solid var(--line);margin-bottom:8px;display:flex;flex-direction:column;gap:2px}
+.dkm-top b{font:800 .95rem 'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:.06em;color:var(--brand)}
+.dkm-top span{font-size:.8rem;color:var(--mute)}
+.hdesk .dm a.dkm-i,.hdesk .dm a.dkm-i:hover,.hdesk .dm a.dkm-i *{text-decoration:none!important}
+.hdesk .dm a.dkm-i{display:flex;align-items:center;gap:13px;padding:10px 12px;border-radius:12px;position:relative;color:var(--ink);font-weight:500;background:transparent;transition:background .2s ease,transform .2s ease,box-shadow .2s ease}
+.hdesk .dm a.dkm-i:hover,.hdesk .dm a.dkm-i:focus-visible{background:linear-gradient(100deg,rgba(201,163,90,.20),rgba(47,122,80,.10));color:var(--ink);transform:translateX(4px);box-shadow:0 6px 18px rgba(11,36,23,.10);outline:none}
+.dkm-ic{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:rgba(47,122,80,.12);color:var(--teal);transition:background .2s ease,color .2s ease,transform .25s ease}
+.dkm-i:hover .dkm-ic,.dkm-i:focus-visible .dkm-ic{background:var(--brand);color:#fff;transform:rotate(-6deg) scale(1.08)}
+:root[data-theme="dark"] .dkm-i:hover .dkm-ic{color:#0b1a12}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dkm-i:hover .dkm-ic{color:#0b1a12}}
+.dkm-tx{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
+.dkm-tx b{font-weight:700;font-size:.93rem;display:flex;align-items:center;gap:8px}
+.dkm-tx small{font-size:.76rem;color:var(--mute);font-weight:400}
+.dkm-tx em{font-style:normal;font-size:.62rem;font-weight:800;letter-spacing:.06em;padding:2px 7px;border-radius:99px;background:var(--acc);color:#1b1500}
+.dkm-ar{font-size:1.3rem;line-height:1;color:var(--acc);opacity:0;transform:translateX(-6px);transition:opacity .2s ease,transform .2s ease}
+.dkm-i:hover .dkm-ar,.dkm-i:focus-visible .dkm-ar{opacity:1;transform:none}
+.hdesk .dm a.dkm-x{margin-top:8px;border-top:1px solid var(--line);border-radius:0 0 12px 12px;padding-top:14px}
+@media(prefers-reduced-motion:reduce){.hdesk .dm.dkm,.dkm-i,.dkm-ic,.dkm-ar{transition:none!important}}
