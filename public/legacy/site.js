@@ -64,11 +64,16 @@ var _DM=document.createElement("div");function $(i){return document.getElementBy
 function sc(s,i,full){var L=full?s[3]:s[3].slice(0,4);return '<article class="sc"><div class="im">'+img(s[4],s[1])+'<span class="no">0'+(i+1)+'</span></div><div class="bd"><div class="ib">'+ic(s[0],26)+'</div><h3>'+s[1]+'</h3><p class="ds">'+s[2]+'</p><ul>'+L.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul><a class="lk" href="'+(SVL[s[4]]||(full?'/contact/':'/services/'))+'">'+(SVL[s[4]]?'Learn more':(full?'Inquire now':'Learn more'))+ic('arrow',16)+'</a>'+(SVL[s[4]]&&full?'<a class="lk" href="/contact/" style="margin-left:16px">Inquire now'+ic('arrow',16)+'</a>':'')+'</div></article>'}
 var SVL={"acc": "/accounting-bookkeeping-services-pakistan/", "tax": "/tax-consultant-pakistan/", "reg": "/company-registration-pakistan/", "aud": "/audit-services-pakistan/", "it": "/it-services-software-development-pakistan/", "hr": "/payroll-hr-outsourcing-pakistan/", "mkt": "/digital-marketing-seo-services-pakistan/"};
 var CT='<div class="ctile"><h3>Need a custom package?</h3><p>Tell us about your business and we will build a service plan that fits your size, market and budget.</p><a class="btn" href="/contact/" style="align-self:flex-start">Get a free quote</a><a class="call" href="tel:+923084535456">'+ic('phone',18)+'+92 308 4535456</a></div>';
-$("hs").innerHTML=SV.map(function(s,i){return sc(s,i,false)}).join("")+CT;
+function fillStatic(){$("hs").innerHTML=SV.map(function(s,i){return sc(s,i,false)}).join("")+CT;
 $("sv").innerHTML=SV.map(function(s,i){return sc(s,i,true)}).join("")+CT;
 $("isv").innerHTML=ISV.map(function(s){return '<div class="c"><div class="ico">'+ic(s[0],26)+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div>'}).join("");
-function cc(k,n,t,href){return '<a class="cc" href="'+href+'">'+img(k,n)+'<span class="bd2">Company formation</span><div class="tx"><h3>'+n+'</h3><p>'+t+'</p><span class="lk">Explore details'+ic('arrow',16)+'</span></div></a>'}
 $("hc").innerHTML=cc("pk","Pakistan","SECP company registration, NTN, FBR, PRA and SRB tax filing and compliance.","#services")+Object.keys(C).map(function(k){var c=C[k];return cc(k,c.n,c.t,"#services/international/"+k)}).join("");
+$("st").querySelectorAll("button").forEach(function(b){b.onclick=function(){nav(b.dataset.t==="international"?"services/international":"services")}});}
+fillStatic();
+
+
+function cc(k,n,t,href){return '<a class="cc" href="'+href+'">'+img(k,n)+'<span class="bd2">Company formation</span><div class="tx"><h3>'+n+'</h3><p>'+t+'</p><span class="lk">Explore details'+ic('arrow',16)+'</span></div></a>'}
+
 
 function show(k){var c=C[k]||C.uae;k=C[k]?k:"uae";
 $("tabs").innerHTML=Object.keys(C).map(function(x){return '<button class="'+(x===k?"on":"")+'" data-k="'+x+'">'+C[x].n+'</button>'}).join("");
@@ -238,7 +243,7 @@ if(t.id==="wht"){whtUI();return}$("tc").innerHTML='<div class="two"><div class="
 function go(){var v={};document.querySelectorAll("#tc [data-f]").forEach(function(e){v[e.dataset.f]=e.tagName==="SELECT"?e.value:(+e.value||0)});
 var R=t.c(v);$("rs").innerHTML=t.tb?R.map(function(r,i){var last=i===R.length-1;return '<tr>'+r.map(function(c,j){return i===0?'<th style="width:auto">'+c+'</th>':(j===0||last?'<th style="width:auto">'+c+'</th>':'<td>'+c+'</td>')}).join("")+'</tr>'}).join(""):R.map(function(r,i){return '<tr><th>'+r[0]+'</th><td'+(i===1?' class="big"':'')+'>'+r[1]+'</td></tr>'}).join("")}
 $("tc").oninput=go;go()}
-$("st").querySelectorAll("button").forEach(function(b){b.onclick=function(){nav(b.dataset.t==="international"?"services/international":"services")}});
+
 var CL={pk:["CNIC copies of all directors / owners","Proposed company names (3 options)","MOA / AOA details and objects","Registered office proof","NTN and bank details","Email and mobile for SECP / FBR portals"],
 uae:["Passport copies of all shareholders & directors","Visa / Emirates ID if United Arab Emirates resident","2–3 proposed trade names","Business activities and licence type","Photo and proof of address","Premises: flexi-desk or lease details"],
 ksa:["Passport copies and attested documents","Parent company documents (if foreign-owned)","Business activity for MISA licence","Proposed company name","Articles of association draft","Planned headcount (Saudisation)"],
@@ -449,6 +454,6 @@ Array.prototype.forEach.call(B,function(b,k){b.onclick=function(){go(k);st()}});
 
 }
 
-window.BZ={route:function(){route();bindPage()},go:null};
+window.BZ={route:function(){fillStatic();route();bindPage()},go:null};
 
 })();
