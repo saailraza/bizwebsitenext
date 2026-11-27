@@ -6,6 +6,15 @@ import Icon from './Icon';
 import { NAV } from '@/lib/site';
 import { DESKS } from '@/lib/desk';
 
+const DESK_TAG = {
+  documents: 'Invoices, letters, vouchers',
+  compliance: 'Due dates and checklists',
+  cfo: 'Cash flow, budget, valuation',
+  industry: 'Shops, property, restaurants',
+  life: 'Budget, CV, GPA tools',
+  ai: 'Business helpers, coming soon',
+};
+
 function isActive(href, path) {
   if (href === '/') return path === '/';
   if (href === '/desk/') return path.startsWith('/desk/') || path.startsWith('/cfo-desk/');
@@ -82,13 +91,40 @@ export default function Header() {
               <Icon n="trend" s={16} />
               <span className="cw">BIZEASE </span>DESK
             </Link>
-            <div className="dm" onClick={() => setShut('desk')}>
+            <div className="dm dkm" onClick={() => setShut('desk')}>
+              <div className="dkm-top">
+                <b>BIZEASE DESK</b>
+                <span>Free tools for your business</span>
+              </div>
               {DESKS.map((d) => (
-                <Link key={d.slug} href={d.slug === 'cfo' ? '/desk/cfo/' : `/desk/${d.slug}/`}>
-                  {d.name}
+                <Link key={d.slug} className="dkm-i" href={`/desk/${d.slug}/`}>
+                  <span className="dkm-ic">
+                    <Icon n={d.icon} s={19} />
+                  </span>
+                  <span className="dkm-tx">
+                    <b>
+                      {d.name}
+                      {d.soon ? <em>Soon</em> : null}
+                    </b>
+                    <small>{DESK_TAG[d.slug]}</small>
+                  </span>
+                  <span className="dkm-ar" aria-hidden="true">
+                    ›
+                  </span>
                 </Link>
               ))}
-              <Link href="/cfo-desk/">Financial Statement Analyzer</Link>
+              <Link className="dkm-i dkm-x" href="/cfo-desk/">
+                <span className="dkm-ic">
+                  <Icon n="trend" s={19} />
+                </span>
+                <span className="dkm-tx">
+                  <b>Financial Statement Analyzer</b>
+                  <small>Upload statements, get ratios</small>
+                </span>
+                <span className="dkm-ar" aria-hidden="true">
+                  ›
+                </span>
+              </Link>
             </div>
           </div>
           <Link className="hbtn cta" href="/contact/">
