@@ -422,3 +422,39 @@ nav a.mg-i:hover .mg-ar,nav a.mg-i:focus-visible .mg-ar{opacity:1;transform:none
 }
 nav a.mg-i:after,nav a.mg-cta:after{display:none!important}
 @media(max-width:1240px){nav.open{max-height:calc(100vh - 78px);overflow-y:auto;overscroll-behavior:contain}}
+
+/* ---------- FOOTER ---------- */
+footer{background:radial-gradient(70% 60% at 0% 0%,rgba(201,163,90,.12),transparent 60%),radial-gradient(60% 50% at 100% 100%,rgba(47,122,80,.18),transparent 60%),#08170f;overflow:hidden}
+.ft-cta{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;margin:56px 0 0;padding:30px 34px;border-radius:22px;border:1px solid rgba(201,163,90,.35);background:linear-gradient(120deg,rgba(201,163,90,.16),rgba(255,255,255,.03))}
+.ft-cta h3{margin:0 0 4px;color:#fff;font-size:1.6rem}
+.ft-cta p{margin:0;color:#cdd9d0;max-width:520px}
+footer a.ft-btn{flex:none;background:var(--acc);color:#1b1500;font-weight:700;padding:13px 24px;border-radius:999px;box-shadow:0 10px 26px rgba(201,163,90,.3);transition:transform .2s ease,box-shadow .2s ease}
+footer a.ft-btn:hover{color:#1b1500;transform:translateY(-3px);box-shadow:0 16px 32px rgba(201,163,90,.42)}
+.ft-main{display:grid;grid-template-columns:1.7fr repeat(4,1fr);gap:34px;padding:52px 0 40px}
+.ft-brand .chip{display:inline-flex;background:#fff;border-radius:12px;padding:8px 12px;margin-bottom:16px}
+.ft-brand .logo-img{height:46px}
+.ft-brand p{max-width:340px;margin:0 0 20px;line-height:1.65}
+.fsoc a{transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.fsoc a:hover{transform:translateY(-4px)}
+footer .ft-col h4{margin-bottom:20px}
+footer .ft-col li{margin-bottom:11px}
+footer .ft-col li a:before{display:none}
+footer .ft-col li a{position:relative;padding-left:0;transition:color .2s ease,padding-left .25s ease}
+footer .ft-col li a:after{content:"";position:absolute;left:0;top:50%;width:0;height:2px;border-radius:2px;background:var(--acc);transform:translateY(-50%);transition:width .25s ease}
+footer .ft-col li a:hover{color:#fff;padding-left:20px}
+footer .ft-col li a:hover:after{width:12px}
+.ft-info{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:6px 0 30px}
+.ft-c{display:flex;align-items:center;gap:13px;padding:15px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.035);transition:background .25s ease,border-color .25s ease,transform .25s ease;min-width:0}
+a.ft-c:hover{background:rgba(201,163,90,.12);border-color:rgba(201,163,90,.5);transform:translateY(-3px)}
+.ft-ci{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(201,163,90,.16);color:var(--acc);transition:background .25s ease,color .25s ease}
+a.ft-c:hover .ft-ci{background:var(--acc);color:#1b1500}
+.ft-c small{display:block;font-size:.74rem;color:#93a99a;margin-bottom:1px}
+.ft-c b{display:block;color:#fff;font-weight:600;font-size:.9rem;overflow-wrap:anywhere}
+.ft-pres{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:20px 0 24px;border-top:1px solid rgba(255,255,255,.1)}
+.ft-pres>span{color:#fff;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.ft-pres>div{display:flex;flex-wrap:wrap;gap:8px}
+footer .ft-pres a{padding:7px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.16);font-size:.84rem;transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
+footer .ft-pres a:hover{background:var(--acc);border-color:var(--acc);color:#1b1500;transform:translateY(-2px)}
+@media(max-width:1100px){.ft-main{grid-template-columns:repeat(4,1fr)}.ft-brand{grid-column:1/-1}.ft-info{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.ft-main{grid-template-columns:1fr 1fr;gap:28px 18px;padding-top:40px}.ft-info{grid-template-columns:1fr}.ft-cta{padding:24px 22px;margin-top:40px}.ft-cta h3{font-size:1.35rem}footer a.ft-btn{width:100%;text-align:center}.fbot{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){.ft-c,footer .ft-col li a,.fsoc a,footer a.ft-btn,footer .ft-pres a{transition:none!important}}
