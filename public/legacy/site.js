@@ -396,7 +396,7 @@ function nav(r){var p=r2p(r);if(!p)return;if(location.pathname!==p){if(window.BZ
 function route(){var h=(p2r(location.pathname)||"home").split("/"),pg=h[0];if(pg==="international"){h=["services","international",h[1]];pg="services"}
 if(P.indexOf(pg)<0)pg="home";
 P.forEach(function(p){$(p).classList.toggle("on",p===pg)});
-document.querySelectorAll("nav a.t").forEach(function(a){var hf=a.getAttribute("href");a.classList.toggle("on",hf===r2p(pg)||(pg==="finance"&&hf===r2p("tax")))});document.querySelectorAll(".seg a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")===r2p(pg))});
+document.querySelectorAll("nav a.t:not(.mg-t)").forEach(function(a){var hf=a.getAttribute("href");a.classList.toggle("on",hf===r2p(pg)||(pg==="finance"&&hf===r2p("tax")))});document.querySelectorAll(".seg a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")===r2p(pg))});
 if(pg==="services"){var it=h[1]==="international";$("sp").style.display=it?"none":"";$("si").style.display=it?"":"none";document.querySelectorAll("#st button").forEach(function(b){b.classList.toggle("on",(b.dataset.t==="international")===it)});if(it)show(h[2])}
 var BRAND="BIZEASE SOLUTIONS",HOME_T="Accounting, Tax and Company Registration in Pakistan",HOME_D="BIZEASE SOLUTIONS: accounting, tax filing, audit and SECP company registration in Pakistan, plus company formation in UAE, Saudi Arabia, Bahrain, UK and USA. Free tax calculators. Free consultation.",RN={check:"Company Setup Document Checklist by Country",cmp:"Compare Company Formation and Tax in UAE, Saudi, Bahrain, UK and USA",pen:"Tax Deadlines and Penalties by Country",faq:"Business Setup, Tax and Accounting FAQs"};
 function seo(pg,h){var pt=PT[pg],t=pt?pt[0]:HOME_T,d=pt?pt[1]:HOME_D,x,sub=h[1];
