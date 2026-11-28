@@ -5,10 +5,10 @@ import clients from '@/content/clients.json';
 export default function ClientsSection() {
   const list = (clients || []).filter((c) => c && c.name && c.logo);
   if (!list.length) return null;
-  // one "set" must be wider than the screen so the loop has no gap
-  const reps = Math.max(1, Math.ceil(8 / list.length));
-  const set = Array.from({ length: reps }).flatMap(() => list);
-  const secs = Math.max(24, set.length * 5);
+  // few clients: show each logo once, centred and still. From 8 clients the strip scrolls;
+  // the second copy of the list is only there to make the loop seamless.
+  const moving = list.length >= 8;
+  const secs = Math.max(24, list.length * 6);
   return (
     <section className="clients" aria-labelledby="clients-h">
       <div className="w">
@@ -17,11 +17,11 @@ export default function ClientsSection() {
           <h2 id="clients-h">Our clients</h2>
         </div>
       </div>
-      <div className="cl-view" style={{ '--cl-t': secs + 's' }}>
+      <div className={'cl-view' + (moving ? '' : ' still')} style={{ '--cl-t': secs + 's' }}>
         <div className="cl-track">
-          {[0, 1].map((k) => (
+          {(moving ? [0, 1] : [0]).map((k) => (
             <ul className="cl-set" key={k} aria-hidden={k === 1 ? 'true' : undefined}>
-              {set.map((c, i) => (
+              {list.map((c, i) => (
                 <li className="cl-card" key={i}>
                   <div className="cl-logo">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
