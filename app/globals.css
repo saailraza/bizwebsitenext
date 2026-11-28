@@ -364,6 +364,7 @@ nav a:after{left:9px;right:9px}
 .cl-logo img{width:auto;height:auto;max-width:100%;max-height:148px;object-fit:contain;display:block}
 .cl-card b{font-size:.95rem;color:var(--ink)}
 .cl-card small{font-size:.84rem;color:var(--mute);font-weight:500}
+.cl-view.still{-webkit-mask-image:none;mask-image:none}.cl-view.still .cl-track{animation:none;width:auto;justify-content:center;flex-wrap:wrap}
 @keyframes cl-move{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.cl-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.cl-set[aria-hidden]{display:none}.cl-view{-webkit-mask-image:none;mask-image:none}}
 @media(max-width:600px){.cl-card{width:210px}.cl-logo{height:140px}.cl-logo img{max-height:118px}}
