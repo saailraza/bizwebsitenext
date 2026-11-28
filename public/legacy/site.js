@@ -437,8 +437,13 @@ $("okt").textContent=nm?"Thank you, "+nm+"! You have applied successfully":"You 
 
 
 function bindPage(){function msg(){return "Hello BizEase, I'm "+$("n").value+" ("+$("p").value+", "+$("e").value+"). Service: "+$("s").value+". "+$("m").value}
-$("wa").onclick=function(){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg()),"_blank")};
-$("ml").onclick=function(){var A=window.BIZ_CFG&&window.BIZ_CFG.formsApi;if(A){var b=$("ml"),t=b.textContent;if(!$("n").value.trim()||!/.+@.+\..+/.test($("e").value)||!$("m").value.trim()){b.textContent="Please fill name, email and message";setTimeout(function(){b.textContent=t},2500);return}b.disabled=true;b.textContent="Sending…";fetch(A+"/v1/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:$("n").value,email:$("e").value,phone:$("p").value,service:$("s").value,message:$("m").value})}).then(function(r){if(!r.ok)throw 0;b.textContent="Sent. We will reply soon.";$("m").value=""}).catch(function(){b.textContent="Could not send. Use WhatsApp.";}).then(function(){b.disabled=false;setTimeout(function(){b.textContent=t},4000)});return}location.href="mailto:"+MAIL+"?subject="+encodeURIComponent("Enquiry: "+$("s").value)+"&body="+encodeURIComponent(msg())};
+$("ml").onclick=function(){var b=$("ml"),m=$("cmsg"),t=b.dataset.t||(b.dataset.t=b.textContent);function say(x,ok){m.textContent=x;m.style.color=ok?"#1f7a46":"#b3261e"}
+if($("hp").value)return;
+if(!$("n").value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("e").value.trim())||!$("m").value.trim()){say("Please enter your name, a valid email and your message.",false);return}
+if(!/^https?:/.test(location.protocol)){say("Messages can be sent only from the live website.",false);return}
+var fd=new FormData();fd.append("name",$("n").value.trim());fd.append("email",$("e").value.trim());fd.append("phone",$("p").value.trim());fd.append("service",$("s").value);fd.append("message",$("m").value.trim());fd.append("_subject","New website enquiry – BIZEASE SOLUTIONS");fd.append("_captcha","false");fd.append("_template","table");
+b.disabled=true;b.textContent="Sending…";say("",true);
+fetch("https://formsubmit.co/info@bizeasesolutions.online",{method:"POST",body:fd,mode:"no-cors"}).then(function(){say("Thank you! Your message has been sent. We will reply within 24 business hours.",true);$("n").value=$("e").value=$("p").value=$("m").value=""}).catch(function(){say("We could not send your message. Please check your internet connection and try again.",false)}).then(function(){b.disabled=false;b.textContent=t})};
 (function(){var els=document.querySelectorAll("#home .c,#home h2,#home .band,#home .portal");els.forEach(function(e,i){e.classList.add("rv");e.style.transitionDelay=(i%4)*70+"ms"});
 if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
 var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})})();
