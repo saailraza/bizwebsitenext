@@ -14,11 +14,28 @@ const DESK_TAG = {
   ai: 'Business helpers, coming soon',
 };
 
+const DESK_AC = ['#c9a35a', '#4fb286', '#d98c5f', '#6aa7d8', '#c9a35a', '#4fb286'];
+
 const MENUS = [
+  {
+    key: 'company',
+    label: 'Company',
+    href: '/about/',
+    icon: 'users',
+    ac: '#6aa7d8',
+    title: 'Meet the team behind BIZEASE',
+    text: 'One accounting and tax team for your whole business.',
+    items: [
+      { href: '/about/', icon: 'users', label: 'About us', text: 'Who we are and how we work', ac: '#6aa7d8' },
+      { href: '/careers/', icon: 'award', label: 'Careers', text: 'Grow your accounting and tax career with us', ac: '#4fb286' },
+      { href: '/contact/', icon: 'mail', label: 'Contact', text: 'Call, WhatsApp or send a message', ac: '#c9a35a' },
+    ],
+  },
   {
     key: 'services',
     label: 'Services',
     href: '/services/',
+    icon: 'brief',
     ac: '#c9a35a',
     title: 'Everything your business needs, in one team',
     text: 'Accounting, taxation, audit and company setup at home and abroad.',
@@ -32,6 +49,7 @@ const MENUS = [
     key: 'tools',
     label: 'Tools',
     href: '/tax-calculators/',
+    icon: 'calc',
     ac: '#4fb286',
     title: 'Work out the numbers before you decide',
     text: 'Calculators and ready-made software for owners and shopkeepers.',
@@ -45,6 +63,7 @@ const MENUS = [
     key: 'insights',
     label: 'Insights',
     href: '/resources/',
+    icon: 'book',
     ac: '#d98c5f',
     title: 'Answers you can use today',
     text: 'Checklists, deadlines and guides written by our team.',
@@ -54,16 +73,17 @@ const MENUS = [
     ],
   },
   {
-    key: 'company',
-    label: 'Company',
-    href: '/about/',
-    ac: '#6aa7d8',
-    title: 'Meet the team behind BIZEASE',
-    text: 'One accounting and tax team for your whole business.',
+    key: 'desk',
+    label: 'BIZEASE DESK',
+    href: '/desk/',
+    ac: '#c9a35a',
+    icon: 'trend',
+    title: 'Free tools for your business',
+    text: 'Invoices, letters, due dates and calculators in one place.',
+    cta: { href: '/desk/', label: 'Open BIZEASE DESK' },
     items: [
-      { href: '/about/', icon: 'users', label: 'About us', text: 'Who we are and how we work', ac: '#6aa7d8' },
-      { href: '/careers/', icon: 'award', label: 'Careers', text: 'Grow your accounting and tax career with us', ac: '#4fb286' },
-      { href: '/contact/', icon: 'mail', label: 'Contact', text: 'Call, WhatsApp or send a message', ac: '#c9a35a' },
+      ...DESKS.map((d, n) => ({ href: `/desk/${d.slug}/`, icon: d.icon, label: d.name, text: DESK_TAG[d.slug], soon: d.soon, ac: DESK_AC[n % DESK_AC.length] })),
+      { href: '/cfo-desk/', icon: 'trend', label: 'Financial Statement Analyzer', text: 'Upload statements, get ratios', ac: '#6aa7d8' },
     ],
   },
 ];
@@ -123,18 +143,23 @@ export default function Header() {
               onMouseLeave={() => setShut('')}
             >
               <Link className={'t mg-t' + (menuOn(m, path) ? ' on' : '')} href={m.href}>
-                {m.label}
-                <svg className="mg-car" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true">
-                  <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
+                <span className="mg-ti">
+                  <Icon n={m.icon} s={16} />
+                </span>
+                <span className="mg-tl">{m.label}</span>
+                <span className="mg-car" aria-hidden="true">
+                  <svg viewBox="0 0 10 6" width="9" height="6">
+                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </span>
               </Link>
               <div className="mg-p">
                 <div className="mg-in">
                   <div className="mg-f">
                     <b>{m.title}</b>
                     <p>{m.text}</p>
-                    <Link className="mg-cta" href="/contact/">
-                      Book a free consultation
+                    <Link className="mg-cta" href={m.cta ? m.cta.href : '/contact/'}>
+                      {m.cta ? m.cta.label : 'Book a free consultation'}
                     </Link>
                   </div>
                   <div className="mg-g">
@@ -144,7 +169,10 @@ export default function Header() {
                           <Icon n={i.icon} s={20} />
                         </span>
                         <span className="mg-tx">
-                          <b>{i.label}</b>
+                          <b>
+                            {i.label}
+                            {i.soon ? <em>Soon</em> : null}
+                          </b>
                           <small>{i.text}</small>
                         </span>
                         <span className="mg-ar" aria-hidden="true">
@@ -164,47 +192,6 @@ export default function Header() {
           <button className="tbtn" id="th" aria-label="Toggle theme" title="Toggle theme" onClick={toggleTheme}>
             🌓
           </button>
-          <div className={'dd hdesk' + (shut === 'desk' ? ' shut' : '')} onMouseLeave={() => setShut('')}>
-            <Link className="hbtn cfob" href="/desk/" title="BIZEASE DESK: free business and finance tools" onClick={() => setShut('desk')}>
-              <Icon n="trend" s={16} />
-              <span className="cw">BIZEASE </span>DESK
-            </Link>
-            <div className="dm dkm" onClick={() => setShut('desk')}>
-              <div className="dkm-top">
-                <b>BIZEASE DESK</b>
-                <span>Free tools for your business</span>
-              </div>
-              {DESKS.map((d) => (
-                <Link key={d.slug} className="dkm-i" href={`/desk/${d.slug}/`}>
-                  <span className="dkm-ic">
-                    <Icon n={d.icon} s={19} />
-                  </span>
-                  <span className="dkm-tx">
-                    <b>
-                      {d.name}
-                      {d.soon ? <em>Soon</em> : null}
-                    </b>
-                    <small>{DESK_TAG[d.slug]}</small>
-                  </span>
-                  <span className="dkm-ar" aria-hidden="true">
-                    ›
-                  </span>
-                </Link>
-              ))}
-              <Link className="dkm-i dkm-x" href="/cfo-desk/">
-                <span className="dkm-ic">
-                  <Icon n="trend" s={19} />
-                </span>
-                <span className="dkm-tx">
-                  <b>Financial Statement Analyzer</b>
-                  <small>Upload statements, get ratios</small>
-                </span>
-                <span className="dkm-ar" aria-hidden="true">
-                  ›
-                </span>
-              </Link>
-            </div>
-          </div>
           <Link className="hbtn cta" href="/contact/">
             Free Consultation
           </Link>
