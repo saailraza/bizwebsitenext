@@ -556,3 +556,8 @@ nav a.t.mg-t.on .mg-ti{background:var(--ac);color:#10201a}
 }
 @media(min-width:1241px) and (max-width:1380px){nav a.t.mg-t{padding:5px 9px 5px 6px;gap:7px;font-size:.84rem}.mg-ti{width:24px;height:24px}nav{gap:4px}}
 @media(prefers-reduced-motion:reduce){nav a.t.mg-t,.mg-ti,nav a.t.mg-t .mg-car{transition:none!important}}
+
+/* Sentence case in header and footer */
+footer h4,footer .ft-col h4{text-transform:none;letter-spacing:.02em;font-size:.98rem}
+.ft-pres>span{text-transform:none;letter-spacing:.02em;font-size:.98rem}
+header nav,header .hbtn,header nav a{text-transform:none}
