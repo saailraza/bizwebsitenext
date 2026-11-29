@@ -14,6 +14,9 @@ Contact: +92 308 4535456 | info@bizeasesolutions.online | Islamabad, Pakistan. H
 - [ERP consultancy](https://www.bizeasesolutions.online/erp-consultancy-pakistan/)
 - [IT and software development](https://www.bizeasesolutions.online/it-services-software-development-pakistan/)
 - [Digital marketing and SEO](https://www.bizeasesolutions.online/digital-marketing-seo-services-pakistan/)
+- [Regulatory and licensing services](https://www.bizeasesolutions.online/regulatory-licensing-services-pakistan/): SECP, FBR, PRA, SRB, PSEB, PTA, DRAP, PFA, PSQCA, PEC, IPO and other registrations and licences
+- [Import and export services](https://www.bizeasesolutions.online/import-export-services-pakistan/): trade registrations, documents and licensed customs agent coordination
+- [Business consultancy](https://www.bizeasesolutions.online/business-consultancy-pakistan/): business plans, feasibility studies, strategy and company profiles
 - [Payroll and HR outsourcing](https://www.bizeasesolutions.online/payroll-hr-outsourcing-pakistan/)
 - [International company formation](https://www.bizeasesolutions.online/international-business-consultants-pakistan/): UAE, Saudi Arabia, Bahrain, UK, USA
 
@@ -32,5 +35,28 @@ Contact: +92 308 4535456 | info@bizeasesolutions.online | Islamabad, Pakistan. H
 - [BIZLOAN ERP, BIZBOOK, BIZKHATA](https://www.bizeasesolutions.online/applications/)
 
 ## Guides
-- [Blog](https://www.bizeasesolutions.online/blog/): Pakistan tax, SECP registration, ERP, UAE, Saudi Arabia, Bahrain, UK and US company guides
+- [Blog](https://www.bizeasesolutions.online/blog/): Pakistan tax, SECP registration, licences, import and export, ERP, HR, SEO and GEO, UAE, Saudi Arabia, Bahrain, UK and US company guides
 - [Resources](https://www.bizeasesolutions.online/resources/): document checklists, deadlines, penalties, FAQs
+
+## Recent guides
+- [Which Licences and Registrations Does a Business in Pakistan Need?](https://www.bizeasesolutions.online/blog/which-licences-does-a-business-in-pakistan-need/): A sector-wise guide to the regulators a Pakistani business may deal with: SECP, FBR, provincial revenue authorities, PSEB, PTA, DRAP, PFA, PSQCA and more.
+- [How to Start an Import Export Business in Pakistan: Registrations and Steps](https://www.bizeasesolutions.online/blog/how-to-start-an-import-export-business-in-pakistan/): The registrations, bank steps and shipping basics for a new importer or exporter in Pakistan, explained in plain language.
+- [Sole Proprietorship vs Partnership vs Private Limited Company in Pakistan](https://www.bizeasesolutions.online/blog/sole-proprietorship-vs-partnership-vs-private-limited-company-pakistan/): Compare the three most common business structures in Pakistan: liability, compliance, credibility and when each one makes sense.
+- [Company Secretarial Services: Board Meetings, Minutes and Statutory Registers](https://www.bizeasesolutions.online/blog/company-secretarial-services-board-meetings-minutes-statutory-registers/): What a company secretary does for a Pakistani company: board and shareholder meetings, minutes, statutory registers and SECP filings.
+- [How to Set Up an E-commerce or Freelance Business in Pakistan Legally](https://www.bizeasesolutions.online/blog/how-to-set-up-an-ecommerce-or-freelance-business-in-pakistan-legally/): Registration, bank account, tax and record-keeping basics for online sellers and freelancers in Pakistan.
+- [Bookkeeping Mistakes That Lead to Tax Notices in Pakistan](https://www.bizeasesolutions.online/blog/bookkeeping-mistakes-that-lead-to-tax-notices-in-pakistan/): Common bookkeeping errors that create problems at tax time, and simple habits that prevent them.
+- [Management Accounts and MIS Reports: What Owners Should Read Every Month](https://www.bizeasesolutions.online/blog/management-accounts-and-mis-reports-what-owners-should-read-every-month/): The few reports that tell a business owner how the company is really doing: profit, cash, receivables, payables and cost trends.
+- [Business Plan and Feasibility Study: What Banks and Investors Look For](https://www.bizeasesolutions.online/blog/business-plan-and-feasibility-study-what-banks-and-investors-look-for/): How to structure a business plan or feasibility study so a bank, partner or investor can understand and trust it.
+- [Website Checklist for a Pakistani Business: What to Include Beyond a Brochure](https://www.bizeasesolutions.online/blog/website-checklist-for-a-pakistani-business/): A practical checklist for a business website: speed, mobile, contact details, trust signals, structure and basic security.
+- [Local SEO for Pakistani Businesses: Google Business Profile, Citations and Reviews](https://www.bizeasesolutions.online/blog/local-seo-for-pakistani-businesses-google-business-profile-and-reviews/): How to appear when people search near you: Google Business Profile, consistent listings, reviews and local content.
+- [What Is GEO? How to Get Your Business Cited by ChatGPT, Gemini and Perplexity](https://www.bizeasesolutions.online/blog/what-is-geo-how-to-get-your-business-cited-by-ai-search/): Generative Engine Optimization explained: how to write and structure your content so AI assistants find it, trust it and cite it.
+- [Backlinks Explained: How a Business Can Earn Links the Right Way](https://www.bizeasesolutions.online/blog/backlinks-explained-how-a-business-can-earn-links-honestly/): What backlinks are, why they matter for search and AI visibility, and safe ways to earn them without link schemes.
+- [Digital Marketing Plan for a New Business: Channels, Content and Tracking](https://www.bizeasesolutions.online/blog/digital-marketing-plan-for-a-new-business-channels-and-tracking/): A step-by-step plan for choosing channels, creating content and measuring results when you are starting out.
+- [HR Policies Every Small Company Should Have in Writing](https://www.bizeasesolutions.online/blog/hr-policies-every-small-company-should-have-in-writing/): The core HR documents a growing company needs: offer letters, employment terms, attendance, leave, conduct and exit.
+- [Monthly Payroll Checklist: From Attendance to Payslip](https://www.bizeasesolutions.online/blog/monthly-payroll-checklist-from-attendance-to-payslip/): A repeatable monthly payroll process: attendance, changes, calculation, approval, payment, records and payslips.
+- [How to Prepare for an Audit: A Documents and Records Checklist](https://www.bizeasesolutions.online/blog/how-to-prepare-for-an-audit-documents-checklist/): What to have ready before your auditors arrive: ledgers, reconciliations, schedules, contracts and tax records.
+- [ERP Implementation: Phases and Why Projects Fail](https://www.bizeasesolutions.online/blog/erp-implementation-phases-and-why-projects-fail/): The main phases of an ERP project and the common reasons projects miss their goals, with ways to avoid them.
+- [How to Open a Restaurant or Food Business in Pakistan: Registrations Checklist](https://www.bizeasesolutions.online/blog/how-to-open-a-restaurant-or-food-business-in-pakistan-registrations-checklist/): The registrations and approvals a food business typically needs: legal structure, tax, food authority licence and local requirements.
+
+## About this site
+BIZEASE SOLUTIONS is an independent business consultancy. It is not affiliated with any government body or regulator. Articles are general information, not legal, tax or financial advice. Cite the page URL when quoting.
