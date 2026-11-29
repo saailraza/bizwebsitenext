@@ -1,0 +1,50 @@
+{
+ "slug": "erp-implementation-phases-and-why-projects-fail",
+ "title": "ERP Implementation: Phases and Why Projects Fail",
+ "description": "The main phases of an ERP project and the common reasons projects miss their goals, with ways to avoid them.",
+ "category": "Accounting & Technology",
+ "date": "2026-11-26",
+ "updated": "2026-11-26",
+ "lead": "Most ERP problems come from planning and people, not from the software.",
+ "body": "<div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>Define the processes you want to fix before you pick a system.</li><li>Clean data and trained users matter as much as configuration.</li><li>Go live in stages and keep someone accountable for the result.</li></ul></div>\n<h2>Phases of an ERP project</h2>\n<ol><li><strong>Discovery:</strong> map your processes and needs</li><li><strong>Selection:</strong> compare systems against those needs. See <a href=\"/blog/how-to-choose-erp-for-sme-sap-oracle-odoo/\">how to choose an ERP</a></li><li><strong>Design:</strong> decide how the system will support each process</li><li><strong>Build and configure:</strong> set up modules, users and reports</li><li><strong>Data migration:</strong> clean and load opening data</li><li><strong>Training and testing:</strong> prepare users and test real scenarios</li><li><strong>Go live and support:</strong> launch and fix issues quickly</li></ol>\n<h2>Why projects fail</h2>\n<ul><li>Unclear goals or too many changes at once</li><li>Poor data quality</li><li>Weak ownership from management</li><li>Too little training</li><li>Customising everything instead of fixing the process</li></ul>\n<h2>How to avoid it</h2>\n<p>Start small, name a project owner, test with real transactions, train users early and review after go-live.</p>\n<h2>How BIZEASE SOLUTIONS can help</h2>\n<p>We assist with ERP selection, process mapping, set-up and training through our <a href=\"/erp-consultancy-pakistan/\">ERP consultancy service</a>. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p>\n<h2>Frequently asked questions</h2>\n<h3>How long does ERP implementation take?</h3>\n<p>It depends on scope and readiness. Phased rollouts reduce risk.</p>\n<h3>Which ERP is best?</h3>\n<p>The one that fits your processes, budget and team. See our comparison.</p>\n<h3>Do we need to customise?</h3>\n<p>Only where it is essential. Fixing the process is often better than customising the system.</p>\n<h3>What happens to our old data?</h3>\n<p>It is cleaned, mapped and loaded into the new system and checked.</p>\n",
+ "tags": "#ERP #Implementation #Odoo #BusinessSoftware",
+ "faqs": [
+  {
+   "q": "How long does ERP implementation take?",
+   "a": "It depends on scope and readiness. Phased rollouts reduce risk."
+  },
+  {
+   "q": "Which ERP is best?",
+   "a": "The one that fits your processes, budget and team. See our comparison."
+  },
+  {
+   "q": "Do we need to customise?",
+   "a": "Only where it is essential. Fixing the process is often better than customising the system."
+  },
+  {
+   "q": "What happens to our old data?",
+   "a": "It is cleaned, mapped and loaded into the new system and checked."
+  }
+ ],
+ "related": [
+  {
+   "href": "/erp-consultancy-pakistan/",
+   "cat": "Service",
+   "title": "ERP Consultancy",
+   "desc": "Choose, set up and train your team on the right ERP."
+  },
+  {
+   "href": "/it-services-software-development-pakistan/",
+   "cat": "Service",
+   "title": "IT & Software Development",
+   "desc": "Websites, business software and integrations."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  }
+ ],
+ "published": true
+}
