@@ -9,15 +9,15 @@ const COLS = [
     links: [
       ['/services/', 'Pakistan'],
       ['/services/international/', 'International'],
-      ['/contact/', 'Free consultation'],
+      ['/contact/', 'Free Consultation'],
     ],
   },
   {
     title: 'Tools',
     links: [
-      ['/desk/', 'BIZEASE DESK'],
-      ['/tax-calculators/', 'Tax calculators'],
-      ['/financial-calculators/', 'Financial calculators'],
+      ['/desk/', 'BIZEASE Desk'],
+      ['/tax-calculators/', 'Tax Calculators'],
+      ['/financial-calculators/', 'Financial Calculators'],
       ['/applications/', 'Applications'],
     ],
   },
@@ -26,14 +26,14 @@ const COLS = [
     links: [
       ['/resources/', 'Resources'],
       ['/blog/', 'Blog'],
-      ['/cfo-desk/', 'Statement analyzer'],
+      ['/cfo-desk/', 'Statement Analyzer'],
     ],
   },
   {
     title: 'Company',
     links: [
       ['/', 'Home'],
-      ['/about/', 'About us'],
+      ['/about/', 'About Us'],
       ['/careers/', 'Careers'],
       ['/contact/', 'Contact'],
     ],
@@ -59,7 +59,7 @@ export default function Footer() {
             <p>Your first consultation is free, with clear next steps and no obligation.</p>
           </div>
           <Link className="ft-btn" href="/contact/">
-            Book a free consultation
+            Book a Free Consultation
           </Link>
         </div>
 
@@ -129,14 +129,14 @@ export default function Footer() {
               <Icon n="clock" s={18} />
             </span>
             <span>
-              <small>Working hours</small>
+              <small>Working Hours</small>
               <b>Mon – Sat, 10am – 6pm PKT</b>
             </span>
           </div>
         </div>
 
         <div className="ft-pres">
-          <span>Global presence</span>
+          <span>Global Presence</span>
           <div>
             {PRESENCE.map(([h, l]) => (
               <Link key={h} href={h}>

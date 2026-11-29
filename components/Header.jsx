@@ -26,7 +26,7 @@ const MENUS = [
     title: 'Meet the team behind BIZEASE',
     text: 'One accounting and tax team for your whole business.',
     items: [
-      { href: '/about/', icon: 'users', label: 'About us', text: 'Who we are and how we work', ac: '#6aa7d8' },
+      { href: '/about/', icon: 'users', label: 'About Us', text: 'Who we are and how we work', ac: '#6aa7d8' },
       { href: '/careers/', icon: 'award', label: 'Careers', text: 'Grow your accounting and tax career with us', ac: '#4fb286' },
       { href: '/contact/', icon: 'mail', label: 'Contact', text: 'Call, WhatsApp or send a message', ac: '#c9a35a' },
     ],
@@ -42,7 +42,7 @@ const MENUS = [
     items: [
       { href: '/services/', icon: 'brief', label: 'Pakistan', text: 'Registration, taxation, accounting and audit', ac: '#c9a35a' },
       { href: '/services/international/', icon: 'globe', label: 'International', text: 'Company incorporation in the Gulf, UK and US', ac: '#4fb286' },
-      { href: '/contact/', icon: 'msg', label: 'Free consultation', text: 'Tell us what you need, we reply within 24 hours', ac: '#d98c5f' },
+      { href: '/contact/', icon: 'msg', label: 'Free Consultation', text: 'Tell us what you need, we reply within 24 hours', ac: '#d98c5f' },
     ],
   },
   {
@@ -54,8 +54,8 @@ const MENUS = [
     title: 'Work out the numbers before you decide',
     text: 'Calculators and ready-made software for owners and shopkeepers.',
     items: [
-      { href: '/tax-calculators/', icon: 'calc', label: 'Tax calculators', text: 'Estimate your tax in seconds', ac: '#c9a35a' },
-      { href: '/financial-calculators/', icon: 'trend', label: 'Financial calculators', text: 'Loans, returns and planning', ac: '#4fb286' },
+      { href: '/tax-calculators/', icon: 'calc', label: 'Tax Calculators', text: 'Estimate your tax in seconds', ac: '#c9a35a' },
+      { href: '/financial-calculators/', icon: 'trend', label: 'Financial Calculators', text: 'Loans, returns and planning', ac: '#4fb286' },
       { href: '/applications/', icon: 'monitor', label: 'Applications', text: 'Software for lenders and growing businesses', ac: '#6aa7d8' },
     ],
   },
@@ -74,13 +74,13 @@ const MENUS = [
   },
   {
     key: 'desk',
-    label: 'BIZEASE DESK',
+    label: 'BIZEASE Desk',
     href: '/desk/',
     ac: '#c9a35a',
     icon: 'trend',
     title: 'Free tools for your business',
     text: 'Invoices, letters, due dates and calculators in one place.',
-    cta: { href: '/desk/', label: 'Open BIZEASE DESK' },
+    cta: { href: '/desk/', label: 'Open BIZEASE Desk' },
     items: [
       ...DESKS.map((d, n) => ({ href: `/desk/${d.slug}/`, icon: d.icon, label: d.name, text: DESK_TAG[d.slug], soon: d.soon, ac: DESK_AC[n % DESK_AC.length] })),
       { href: '/cfo-desk/', icon: 'trend', label: 'Financial Statement Analyzer', text: 'Upload statements, get ratios', ac: '#6aa7d8' },
@@ -159,7 +159,7 @@ export default function Header() {
                     <b>{m.title}</b>
                     <p>{m.text}</p>
                     <Link className="mg-cta" href={m.cta ? m.cta.href : '/contact/'}>
-                      {m.cta ? m.cta.label : 'Book a free consultation'}
+                      {m.cta ? m.cta.label : 'Book a Free Consultation'}
                     </Link>
                   </div>
                   <div className="mg-g">
