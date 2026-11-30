@@ -288,13 +288,6 @@ if(k==="pen"){h='<div class="c tw"><table style="min-width:560px"><tr><th style=
 if(k==="faq"){h=FQ.map(function(q){return '<details><summary>'+q[0]+'</summary><p>'+q[1]+'</p></details>'}).join("")}
 $("rc").innerHTML=h+(k==="check"?"":"")+'<p class="note" style="color:var(--mute)">General information only. Rules, fees and penalty frameworks change; confirm current requirements with an adviser or the official authority.</p>';
 if(k==="check"){var cs=$("cs");function dr(){var L=CL[cs.value];$("cl").innerHTML=L.map(function(x){return '<label class="ck"><input type="checkbox">'+x+'</label>'}).join("");function up(){var n=document.querySelectorAll("#cl input:checked").length;$("cp").textContent=n+" / "+L.length}up();$("cl").onchange=up}cs.onchange=dr;dr()}}
-$("hq").onclick=function(){var b=$("hq"),m=$("hmsg"),t=b.dataset.t||(b.dataset.t=b.textContent);function say(x,ok){if(m){m.textContent=x;m.style.color=ok?"#1f7a46":"#b3261e"}}
-var nm=$("hn").value.trim(),ph=$("hp").value.trim();
-if(!nm||ph.replace(/\D/g,"").length<7){say("Please enter your name and a valid WhatsApp number.",false);return}
-if(!/^https?:/.test(location.protocol)){say("Requests can be sent only from the live website.",false);return}
-var fd=new FormData();fd.append("name",nm);fd.append("phone",ph);fd.append("service",$("hs2").value);fd.append("country",$("hc2").value);fd.append("message","Free consultation request from the home page. Service: "+$("hs2").value+". Country: "+$("hc2").value+".");fd.append("_subject","New free consultation request – BIZEASE SOLUTIONS");fd.append("_captcha","false");fd.append("_template","table");fd.append("_honey","");
-b.disabled=true;b.textContent="Sending…";say("",true);
-fetch("https://formsubmit.co/info@bizeasesolutions.online",{method:"POST",body:fd,mode:"no-cors"}).then(function(){say("",true);okPop(nm.split(/\s+/)[0],"contact");$("hn").value=$("hp").value=""}).catch(function(){say("We could not send your request. Please check your internet connection and try again.",false)}).then(function(){b.disabled=false;b.textContent=t})};
 /* ===== FINANCIAL CALCULATORS ===== */
 var FCUR="PKR",CURS=["PKR","AED","SAR","BHD","GBP","USD","EUR"];
 function fx(x){return isFinite(x)?x.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}):"n/a"}
