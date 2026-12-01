@@ -18,6 +18,8 @@ const csp = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   trailingSlash: true,
+  // new value on every deploy, so browsers never run an old /legacy script with a new page
+  env: { LEGACY_V: process.env.VERCEL_GIT_COMMIT_SHA || String(Date.now()) },
   poweredByHeader: false,
   reactStrictMode: true,
   // the admin API reads the service list from /content at run time
@@ -47,7 +49,7 @@ const nextConfig = {
       },
       {
         source: '/legacy/:file*',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=3600, must-revalidate' }],
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' }],
       },
     ];
   },
