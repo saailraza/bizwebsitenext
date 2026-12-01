@@ -71,7 +71,7 @@ function fillStatic(){$("hs").innerHTML=SV.map(function(s,i){return sc(s,i,false
 $("sv").innerHTML=SV.map(function(s,i){return sc(s,i,true)}).join("")+CT;
 $("isv").innerHTML=ISV.map(function(s){return '<div class="c"><div class="ico">'+ic(s[0],26)+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div>'}).join("");
 $("hc").innerHTML=cc("pk","Pakistan","SECP company registration, NTN, FBR, PRA and SRB tax filing and compliance.","#services")+Object.keys(C).map(function(k){var c=C[k];return cc(k,c.n,c.t,"#services/international/"+k)}).join("");
-$("st").querySelectorAll("button").forEach(function(b){b.onclick=function(){nav(b.dataset.t==="international"?"services/international":"services")}});}
+$("stt").querySelectorAll("button").forEach(function(b){b.onclick=function(){nav(b.dataset.t==="international"?"services/international":"services")}});}
 fillStatic();
 
 var SVD=null,SVD_P=null,svLast=null;
@@ -455,6 +455,11 @@ $("hbsel").onclick=function(){$("hbsb").classList.toggle("open")};
 if(m==="tax"){$("fc").innerHTML="";tax(it.id)}else{$("tc").innerHTML="";fin(it.id)}
 hydrate()}
 function hubInit(pg,sub){var hs=(location.hash||"").match(/^#([tf])-([a-z0-9]+)$/),m=pg==="finance"?"fin":"tax";if(!sub&&hs){m=hs[1]==="f"?"fin":"tax";sub=hs[2]}if(sub==="pk5")sub="pk";hub(m,sub)}
+var SVH={pk:{h:"Everything your business needs for accounting, tax and compliance",p:"Bookkeeping, FBR and SECP filings, audit, payroll, ERP and company formation in Pakistan, the UAE, Saudi Arabia, Bahrain, the UK and the USA.",t:[["acc","Accounting"],["tax","Tax Filing"],["aud","Audit"],["reg","Company Registration"],["it","IT And ERP"],["hr","HR And Payroll"]]},
+intl:{h:"Set up and run your company abroad with one local-minded team",p:"Company formation, tax registration and compliance support in the UAE, Saudi Arabia, Bahrain, the United Kingdom and the United States, coordinated from Islamabad.",t:[["uae","United Arab Emirates"],["ksa","Saudi Arabia"],["bh","Bahrain"],["uk","United Kingdom"],["us","United States"],["pk","Pakistan"]]}};
+function svHero(it){var k=it?"intl":"pk",d=SVH[k],g=$("stt");if(!g)return;g.dataset.m=k;g.querySelectorAll("button").forEach(function(b){var on=b.dataset.m===k;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+$("stn-p").textContent=SV.length;$("stn-i").textContent=Object.keys(C).length;$("svh1").textContent=d.h;$("svhp").textContent=d.p;
+var m=$("svm2");if(m.dataset.k!==k){m.dataset.k=k;m.innerHTML=d.t.map(function(x,i){return '<div class="svh-t t'+(i+1)+'">'+img(x[0],x[1],700)+'<span>'+x[1]+'</span></div>'}).join("")}}
 var ORIGIN="https://www.bizeasesolutions.online",RP={home:"",about:"about",services:"services",tax:"tax-calculators",finance:"financial-calculators",cfo:"cfo-desk",resources:"resources",careers:"careers",applications:"applications",contact:"contact"},RPI={};Object.keys(RP).forEach(function(k){RPI[RP[k]]=k});
 function r2p(r){var a=String(r||"").replace(/^#/,"").split("/");if(a[0]==="international")a=["services","international"].concat(a.slice(1));if(!(a[0] in RP))return null;a[0]=RP[a[0]];a=a.filter(Boolean);return "/"+a.join("/")+(a.length?"/":"")}
 function p2r(p){p=String(p||"/").replace(/index\.html$/,"").replace(/^\/+|\/+$/g,"");if(!p)return"home";var a=p.split("/");if(!(a[0] in RPI))return null;a[0]=RPI[a[0]];return a.join("/")}
@@ -463,7 +468,7 @@ function route(){var h=(p2r(location.pathname)||"home").split("/"),pg=h[0];if(pg
 if(P.indexOf(pg)<0)pg="home";
 P.forEach(function(p){$(p).classList.toggle("on",p===pg)});
 document.querySelectorAll("nav a.t:not(.mg-t)").forEach(function(a){var hf=a.getAttribute("href");a.classList.toggle("on",hf===r2p(pg)||(pg==="finance"&&hf===r2p("tax")))});document.querySelectorAll(".seg a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")===r2p(pg))});
-if(pg==="services"){var it=h[1]==="international";$("sp").style.display=it?"none":"";$("si").style.display=it?"":"none";document.querySelectorAll("#st button").forEach(function(b){b.classList.toggle("on",(b.dataset.t==="international")===it)});if(it)show(h[2])}
+if(pg==="services"){var it=h[1]==="international";$("sp").style.display=it?"none":"";$("si").style.display=it?"":"none";svHero(it);if(it)show(h[2])}
 var BRAND="BIZEASE SOLUTIONS",HOME_T="Accounting, Tax and Company Registration in Pakistan",HOME_D="BIZEASE SOLUTIONS: accounting, tax filing, audit and SECP company registration in Pakistan, plus company formation in UAE, Saudi Arabia, Bahrain, UK and USA. Free tax calculators. Free consultation.",RN={check:"Company Setup Document Checklist by Country",cmp:"Compare Company Formation and Tax in UAE, Saudi, Bahrain, UK and USA",pen:"Tax Deadlines and Penalties by Country",faq:"Business Setup, Tax and Accounting FAQs"};
 function seo(pg,h){var pt=PT[pg],t=pt?pt[0]:HOME_T,d=pt?pt[1]:HOME_D,x,sub=h[1];
 if(pg==="tax"&&sub){x=T.filter(function(y){return y.id===sub})[0];if(x){t=x.n.replace(/[^\x00-\x7F]+/g,"").trim()+" Calculator";d=x.d}}
