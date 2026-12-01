@@ -816,3 +816,8 @@ header nav,header .hbtn,header nav a{text-transform:none}
 @media(max-width:520px){.hbt button i{display:none}.hbh-kp{display:none}}
 @media(prefers-reduced-motion:reduce){.hbt-th,.hbh-c,.hbi,.hbi i{transition:none}}
 .hbp #fx td,.hbp #fx th{white-space:nowrap}
+.hbr-h{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.hbr-h h3{margin:0!important}
+.hbpdf{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--acc);background:#c9a35a22;color:var(--acc);border-radius:99px;padding:8px 15px;font:700 .8rem 'Plus Jakarta Sans',Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.hbpdf:hover:not(:disabled){background:var(--acc);color:#14251b;transform:translateY(-1px)}.hbpdf:disabled{opacity:.8;cursor:progress}
+.hbpdf i{display:inline-flex}.hbpdf:focus-visible{outline:2px solid #fff;outline-offset:2px}
