@@ -835,3 +835,17 @@ header nav,header .hbtn,header nav a{text-transform:none}
 @media(max-width:520px){.svh-m{grid-template-rows:repeat(3,84px)}.svh-t span{font-size:.68rem}}
 @media(prefers-reduced-motion:reduce){.svh-t{animation:none}.svh-t img{transition:none}}
 .hbt[data-m="intl"] .hbt-th{transform:translateX(100%)}
+/* ===== Country tabs (International services) ===== */
+.cty{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;margin:0 0 32px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px;box-shadow:var(--sh)}
+.cty-th{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 12px)/5);border-radius:99px;background:linear-gradient(110deg,#0b2417,#2c5a3f);box-shadow:0 8px 20px rgba(11,36,23,.35);transform:translateX(calc(var(--i,0)*100%));transition:transform .45s cubic-bezier(.65,0,.25,1)}
+.cty button{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;min-width:0;border:0;background:transparent;border-radius:99px;padding:13px 8px;cursor:pointer;color:var(--ink);font:700 .95rem 'Plus Jakarta Sans',Inter,sans-serif;transition:color .3s,transform .25s}
+.cty button:hover{background:transparent;color:var(--teal);border:0}
+.cty button.on,.cty button.on:hover{color:#fff;background:transparent}
+.cty .flg{flex:none;width:28px;height:19px;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .3s}
+.cty button:hover .flg{transform:scale(1.12) rotate(-4deg)}
+.cty .cts{display:none;font-weight:700}.cty .ctl{font-weight:700;white-space:nowrap}
+.cty button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:1000px){.cty .ctl{font-size:.86rem}.cty button{gap:7px;padding:12px 4px}}
+@media(max-width:760px){.cty{border-radius:22px}.cty-th{border-radius:17px}.cty button{flex-direction:column;gap:5px;padding:10px 2px;border-radius:17px}.cty .ctl{display:none}.cty .cts{display:block;font-size:.76rem}.cty .flg{width:26px;height:17px}}
+@media(prefers-reduced-motion:reduce){.cty-th,.cty .flg{transition:none}}
+#si>section:first-of-type{padding-top:34px}
