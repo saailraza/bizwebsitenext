@@ -100,7 +100,8 @@ function cc(k,n,t,href){return '<a class="cc" href="'+href+'">'+img(k,n)+'<span 
 
 
 function show(k){var c=C[k]||C.uae;k=C[k]?k:"uae";
-$("tabs").innerHTML=Object.keys(C).map(function(x){return '<button class="'+(x===k?"on":"")+'" data-k="'+x+'">'+C[x].n+'</button>'}).join("");
+var CK=Object.keys(C);$("tabs").className="cty";$("tabs").style.setProperty("--i",CK.indexOf(k));$("tabs").setAttribute("role","group");$("tabs").setAttribute("aria-label","Country");
+$("tabs").innerHTML='<span class="cty-th"></span>'+CK.map(function(x){return '<button type="button" class="'+(x===k?"on":"")+'" data-k="'+x+'" aria-pressed="'+(x===k)+'">'+flag(x)+'<b class="ctl">'+C[x].n+'</b><b class="cts">'+(CCODE[x]||x.toUpperCase())+'</b></button>'}).join("");
 $("cd").innerHTML='<div class="cbn">'+img(k,c.n,1400)+'<div><h2>'+c.n+'</h2><p>'+c.t+'</p></div></div><div class="two"><div class="c"><h3>Entity options</h3><ul>'+c.e.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul><h3>Typical steps</h3><ol style="color:var(--mute);font-size:.94rem">'+c.s.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ol></div><div class="c"><h3>Tax snapshot</h3><div class="tw"><table>'+c.x.map(function(r){return '<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'}).join("")+'</table></div><br><a class="btn" href="/contact/">Enquire about '+c.n+'</a></div></div>';
 document.querySelectorAll("#tabs button").forEach(function(b){b.onclick=function(){nav("services/international/"+b.dataset.k)}})}
 
@@ -455,6 +456,15 @@ $("hbsel").onclick=function(){$("hbsb").classList.toggle("open")};
 if(m==="tax"){$("fc").innerHTML="";tax(it.id)}else{$("tc").innerHTML="";fin(it.id)}
 hydrate()}
 function hubInit(pg,sub){var hs=(location.hash||"").match(/^#([tf])-([a-z0-9]+)$/),m=pg==="finance"?"fin":"tax";if(!sub&&hs){m=hs[1]==="f"?"fin":"tax";sub=hs[2]}if(sub==="pk5")sub="pk";hub(m,sub)}
+var CCODE={uae:"UAE",ksa:"KSA",bh:"BHR",uk:"UK",us:"USA"};
+function flag(k){var o='<svg class="flg" viewBox="0 0 30 20" width="28" height="19" aria-hidden="true"><defs><clipPath id="fc'+k+'"><rect width="30" height="20" rx="3"/></clipPath></defs><g clip-path="url(#fc'+k+')">',c='</g><rect width="30" height="20" rx="3" fill="none" stroke="rgba(0,0,0,.22)"/></svg>',b="";
+if(k==="uae")b='<rect width="30" height="20" fill="#fff"/><rect y="0" x="7.5" width="22.5" height="6.67" fill="#00732f"/><rect x="7.5" y="13.33" width="22.5" height="6.67" fill="#000"/><rect width="7.5" height="20" fill="#ff0000"/>';
+else if(k==="bh")b='<rect width="30" height="20" fill="#ce1126"/><path d="M0 0H9L13 2 9 4 13 6 9 8 13 10 9 12 13 14 9 16 13 18 9 20H0Z" fill="#fff"/>';
+else if(k==="ksa")b='<rect width="30" height="20" fill="#006c35"/><path d="M7 7h2M11 6.5l1.5 1.5L14 6.5M16.5 7h2M21 6.5l1.5 1.5M9 9.2h12" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round"/><path d="M7 14.5h16" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><path d="M7 14.5l-1.2-1.2" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/>';
+else if(k==="uk")b='<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.5"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6.5"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="3.6"/>';
+else if(k==="us"){b='<rect width="30" height="20" fill="#b22234"/>';for(var i=1;i<13;i+=2)b+='<rect y="'+(i*20/13).toFixed(2)+'" width="30" height="'+(20/13).toFixed(2)+'" fill="#fff"/>';b+='<rect width="13" height="10.77" fill="#3c3b6e"/>';for(var r=0;r<3;r++)for(var q=0;q<4;q++)b+='<circle cx="'+(2+q*3)+'" cy="'+(2+r*3)+'" r=".7" fill="#fff"/>'}
+else b='<rect width="30" height="20" fill="#01411c"/>';
+return o+b+c}
 var SVH={pk:{h:"Everything your business needs for accounting, tax and compliance",p:"Bookkeeping, FBR and SECP filings, audit, payroll, ERP and company formation in Pakistan, the UAE, Saudi Arabia, Bahrain, the UK and the USA.",t:[["acc","Accounting"],["tax","Tax Filing"],["aud","Audit"],["reg","Company Registration"],["it","IT And ERP"],["hr","HR And Payroll"]]},
 intl:{h:"Set up and run your company abroad with one local-minded team",p:"Company formation, tax registration and compliance support in the UAE, Saudi Arabia, Bahrain, the United Kingdom and the United States, coordinated from Islamabad.",t:[["uae","United Arab Emirates"],["ksa","Saudi Arabia"],["bh","Bahrain"],["uk","United Kingdom"],["us","United States"],["pk","Pakistan"]]}};
 function svHero(it){var k=it?"intl":"pk",d=SVH[k],g=$("stt");if(!g)return;g.dataset.m=k;g.querySelectorAll("button").forEach(function(b){var on=b.dataset.m===k;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
