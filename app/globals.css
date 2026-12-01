@@ -821,3 +821,17 @@ header nav,header .hbtn,header nav a{text-transform:none}
 .hbpdf{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--acc);background:#c9a35a22;color:var(--acc);border-radius:99px;padding:8px 15px;font:700 .8rem 'Plus Jakarta Sans',Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s,transform .2s}
 .hbpdf:hover:not(:disabled){background:var(--acc);color:#14251b;transform:translateY(-1px)}.hbpdf:disabled{opacity:.8;cursor:progress}
 .hbpdf i{display:inline-flex}.hbpdf:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* ===== Services hero mosaic ===== */
+.svh-m{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:repeat(3,98px);gap:10px;max-width:480px;width:100%;justify-self:end}
+.svh-t{position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(135deg,#2c5a3f,#c9a35a);border:2px solid #fffaf033;box-shadow:0 14px 30px rgba(0,0,0,.28);animation:svIn .7s cubic-bezier(.2,.8,.2,1) both}
+.svh-t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.svh-t:hover img{transform:scale(1.08)}
+.svh-t:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(6,24,15,.78))}
+.svh-t span{position:absolute;left:10px;bottom:8px;right:8px;z-index:1;color:#fff;font:700 .74rem/1.2 'Plus Jakarta Sans',Inter,sans-serif}
+.svh-t.t1{grid-column:1;grid-row:1/3}.svh-t.t2{grid-column:2;grid-row:1}.svh-t.t3{grid-column:3;grid-row:1/3}.svh-t.t4{grid-column:2;grid-row:2/4}.svh-t.t5{grid-column:1;grid-row:3}.svh-t.t6{grid-column:3;grid-row:3}
+.svh-t.t2{animation-delay:.06s}.svh-t.t3{animation-delay:.12s}.svh-t.t4{animation-delay:.18s}.svh-t.t5{animation-delay:.24s}.svh-t.t6{animation-delay:.3s}
+@keyframes svIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@media(max-width:1100px){.svh-m{justify-self:start;max-width:520px}}
+@media(max-width:520px){.svh-m{grid-template-rows:repeat(3,84px)}.svh-t span{font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){.svh-t{animation:none}.svh-t img{transition:none}}
+.hbt[data-m="intl"] .hbt-th{transform:translateX(100%)}
