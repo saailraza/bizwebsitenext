@@ -896,3 +896,8 @@ nav a.t.mg-t.on{background:color-mix(in srgb,var(--ac) 12%,transparent)}
 @media(max-width:700px){.rf-p{padding:18px 16px;border-radius:0 16px 16px 16px}.rf-t{padding:10px 12px 9px;font-size:.88rem}.rf-h h2{font-size:1.3rem}.rf-h .flg{width:36px;height:24px}.rs-st{gap:4px 18px}.rs-ent{min-width:0}.rs-ent td{min-width:0}}
 @media(prefers-reduced-motion:reduce){.rf-t,.rs-st button,.rs-go{transition:none!important}}
 @media print{.rf,.rs-st{display:none!important}.rf-p{border:0;box-shadow:none;padding:0}}
+/* resources country tabs: no scrollbar (swipe on small screens) */
+.rf{overflow-y:hidden!important;scrollbar-width:none!important;-ms-overflow-style:none}
+.rf::-webkit-scrollbar{display:none}
+.rf-t{flex:1 1 auto}
+@media(min-width:1000px){.rf-t{padding-left:12px;padding-right:12px}}
