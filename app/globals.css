@@ -901,3 +901,17 @@ nav a.t.mg-t.on{background:color-mix(in srgb,var(--ac) 12%,transparent)}
 .rf::-webkit-scrollbar{display:none}
 .rf-t{flex:1 1 auto}
 @media(min-width:1000px){.rf-t{padding-left:12px;padding-right:12px}}
+
+/* SCROLLBARS: slim, rounded, theme colours (site-wide) */
+:root{--sbt:color-mix(in srgb,var(--brand) 38%,transparent);--sbh:var(--acc)}
+*{scrollbar-width:thin;scrollbar-color:var(--sbt) transparent}
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-track{background:transparent}
+*::-webkit-scrollbar-thumb{background:var(--sbt);border-radius:99px;border:3px solid transparent;background-clip:content-box;min-height:36px;min-width:36px}
+*::-webkit-scrollbar-thumb:hover{background:var(--sbh);background-clip:content-box}
+*::-webkit-scrollbar-corner{background:transparent}
+html{scrollbar-color:var(--sbt) var(--bg)}
+html::-webkit-scrollbar{width:12px}
+html::-webkit-scrollbar-track{background:var(--bg)}
+.rf,.rf::-webkit-scrollbar{scrollbar-width:none!important}
+.rf::-webkit-scrollbar{display:none!important}
