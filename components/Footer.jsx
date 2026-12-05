@@ -149,8 +149,8 @@ export default function Footer() {
         <div className="fbot">
           <span>© 2026 BIZEASE SOLUTIONS. All rights reserved.</span>
           <span className="links">
-            <Link href="/contact/">Privacy Policy</Link>
-            <Link href="/contact/">Terms of Service</Link>
+            <Link href="/privacy/">Privacy Policy</Link>
+            <Link href="/terms/">Terms of Service</Link>
           </span>
         </div>
       </div>
