@@ -126,8 +126,11 @@ export default function Header() {
           </span>
         </Link>
         <nav id="nav" className={open ? 'open' : ''}>
-          <Link className={'t mg-home' + (path === '/' ? ' on' : '')} href="/">
-            Home
+          <Link className={'t mg-t mg-home' + (path === '/' ? ' on' : '')} href="/">
+            <span className="mg-ti">
+              <Icon n="home" s={16} />
+            </span>
+            <span className="mg-tl">Home</span>
           </Link>
           {MENUS.map((m) => (
             <div
@@ -147,11 +150,6 @@ export default function Header() {
                   <Icon n={m.icon} s={16} />
                 </span>
                 <span className="mg-tl">{m.label}</span>
-                <span className="mg-car" aria-hidden="true">
-                  <svg viewBox="0 0 10 6" width="9" height="6">
-                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </span>
               </Link>
               <div className="mg-p">
                 <div className="mg-in">
