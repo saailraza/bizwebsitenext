@@ -67,3 +67,28 @@ body{margin:0;background:#f4eddc}
 .adm .help ol,.adm .help ul{padding-left:20px}
 .adm .help li{margin:6px 0}
 .adm code{background:#efe6cf;border-radius:5px;padding:1px 6px;font-size:.88em}
+.adm-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.adm-stat{display:flex;flex-direction:column;gap:2px;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;cursor:pointer;transition:border-color .2s,transform .2s}
+.adm-stat:hover{border-color:var(--acc);transform:translateY(-2px)}
+.adm-stat .l{font-size:.8rem;color:var(--mute);font-weight:600}
+.adm-stat b{font:700 1.5rem Fraunces,Georgia,serif;color:var(--brand)}
+.adm-stat .s{font-size:.8rem;color:var(--mute)}
+.adm-ck{list-style:none;margin:0;padding:0}
+.adm-ck li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.adm-ck li:last-child{border-bottom:0}
+.adm-ck .dot{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#fff}
+.adm-ck li.ok .dot{background:var(--ok);border-color:var(--ok)}
+.adm-ck li span:nth-child(2){flex:1}
+.adm-env td,.adm-env th{vertical-align:top}
+.adm-seg{display:inline-flex;gap:2px;background:#efe6cf;border-radius:10px;padding:3px;margin:4px 0 16px}
+.adm-seg button{border:0;background:none;padding:7px 16px;border-radius:8px;font-weight:600;cursor:pointer;color:var(--mute)}
+.adm-seg button.on{background:var(--brand);color:#fff}
+.adm-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.adm-chips button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font-weight:600;cursor:pointer}
+.adm-chips button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.adm-chips em{font-style:normal;font-size:.75rem;margin-left:4px;opacity:.75}
+.adm-acc{display:flex;justify-content:space-between;gap:12px;width:100%;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.adm-acc span{color:var(--mute);font-size:.84rem;white-space:nowrap}
+.adm-env{margin:10px 0 14px}
+.adm-top .in{row-gap:6px}
+@media(max-width:640px){.adm-tabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}.adm-tabs::-webkit-scrollbar{display:none}.adm-tabs button{white-space:nowrap}}
