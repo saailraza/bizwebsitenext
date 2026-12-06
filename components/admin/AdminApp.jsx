@@ -1,5 +1,8 @@
 'use client';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import Dashboard from './Dashboard';
+import ResourcesTab from './ResourcesTab';
+import LegalTab from './LegalTab';
 
 async function api(method, url, body) {
   // the site uses addresses with a trailing slash; asking for it directly avoids a redirect on every call
@@ -35,7 +38,7 @@ export default function AdminApp() {
   const [auth, setAuth] = useState('loading'); // loading | out | in
   const [storage, setStorage] = useState('');
   const [setupError, setSetupError] = useState('');
-  const [tab, setTab] = useState('blog');
+  const [tab, setTab] = useState('dash');
   const [toast, setToast] = useState(null);
 
   // stable, so a tab does not reload (and lose unsaved edits) every time a message appears
@@ -85,12 +88,15 @@ export default function AdminApp() {
         </div>
         <div className="adm-tabs" role="tablist">
           {[
+            ['dash', 'Overview'],
             ['blog', 'Blog posts'],
             ['jobs', 'Jobs'],
             ['apps', 'Applications'],
             ['bot', 'BIZBOT'],
             ['tools', 'Desk tools'],
             ['rates', 'Rates and dates'],
+            ['resources', 'Resources'],
+            ['legal', 'Legal pages'],
             ['help', 'Help'],
           ].map(([k, l]) => (
             <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>
@@ -100,12 +106,22 @@ export default function AdminApp() {
         </div>
       </div>
       <div className="adm-main">
-        {tab === 'blog' && <BlogTab say={say} onAuth={signedOut} />}
-        {tab === 'jobs' && <JobsTab say={say} onAuth={signedOut} />}
-        {tab === 'apps' && <AppsTab say={say} onAuth={signedOut} />}
-        {tab === 'bot' && <BotTab say={say} onAuth={signedOut} />}
-        {tab === 'tools' && <ToolsTab say={say} onAuth={signedOut} />}
-        {tab === 'rates' && <RatesTab say={say} onAuth={signedOut} />}
+        {storage === 'none' && tab !== 'dash' && tab !== 'help' && (
+          <div className="adm-card">
+            <h2>Saving is not set up</h2>
+            <p className="sub">This tab needs saving to be turned on first. The Overview tab shows exactly what is missing.</p>
+            <button className="btn dk" onClick={() => setTab('dash')}>Open Overview</button>
+          </div>
+        )}
+        {tab === 'dash' && <Dashboard say={say} onAuth={signedOut} go={setTab} />}
+        {storage !== 'none' && tab === 'blog' && <BlogTab say={say} onAuth={signedOut} />}
+        {storage !== 'none' && tab === 'jobs' && <JobsTab say={say} onAuth={signedOut} />}
+        {storage !== 'none' && tab === 'apps' && <AppsTab say={say} onAuth={signedOut} />}
+        {storage !== 'none' && tab === 'bot' && <BotTab say={say} onAuth={signedOut} />}
+        {storage !== 'none' && tab === 'tools' && <ToolsTab say={say} onAuth={signedOut} />}
+        {storage !== 'none' && tab === 'rates' && <RatesTab say={say} onAuth={signedOut} />}
+        {storage !== 'none' && tab === 'resources' && <ResourcesTab say={say} onAuth={signedOut} />}
+        {storage !== 'none' && tab === 'legal' && <LegalTab say={say} onAuth={signedOut} />}
         {tab === 'help' && <Help storage={storage} />}
       </div>
       {toast && <div className={'toast' + (toast.bad ? ' bad' : '')} role="status">{toast.text}</div>}
@@ -683,7 +699,7 @@ function Help({ storage }) {
         <li>
           Every save is stored in your GitHub repository. Vercel notices the change and rebuilds the website, so changes appear about <b>one minute</b> after you press Save.
         </li>
-        <li>Blog posts, jobs, application links, BIZBOT settings, the wording of BIZEASE DESK tool pages, and the sales tax rate and compliance dates can be changed here. Tool calculations and design are changed in the code.</li>
+        <li>Blog posts, jobs, application links, BIZBOT settings, the wording of BIZEASE DESK tool pages, the sales tax rate and compliance dates, the Resources checklists and FAQ, and the Privacy Policy and Terms can be changed here. Tool calculations and design are changed in the code.</li>
         <li>You can change the opening paragraph and add headings, lists and links with the toolbar. Use the HTML button for full control.</li>
         <li>
           To hide a post without deleting it, untick <b>Published</b>.
