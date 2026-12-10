@@ -30,6 +30,10 @@ const nextConfig = {
       { source: '/blog/:slug([a-z0-9-]+).html', destination: '/blog/:slug/', permanent: true },
       { source: '/index.html', destination: '/', permanent: true },
       { source: '/:path*/index.html', destination: '/:path*/', permanent: true },
+      // any other old .html address (one, two or three levels) -> clean trailing-slash address
+      { source: '/:slug([a-z0-9-]+).html', destination: '/:slug/', permanent: true },
+      { source: '/:a([a-z0-9-]+)/:slug([a-z0-9-]+).html', destination: '/:a/:slug/', permanent: true },
+      { source: '/:a([a-z0-9-]+)/:b([a-z0-9-]+)/:slug([a-z0-9-]+).html', destination: '/:a/:b/:slug/', permanent: true },
     ];
   },
   async headers() {
