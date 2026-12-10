@@ -26,6 +26,15 @@ const nextConfig = {
   outputFileTracingIncludes: { '/api/admin/landing': ['./content/landing.json'] },
   async redirects() {
     return [
+      // malformed addresses Google found in earlier versions of the site
+      { source: '/careers/Careers', destination: '/careers/', permanent: true },
+      { source: '/contact/Contact', destination: '/contact/', permanent: true },
+      { source: '/resources/Resources', destination: '/resources/', permanent: true },
+      { source: '/applications/Applications', destination: '/applications/', permanent: true },
+      { source: '/blog/Blog', destination: '/blog/', permanent: true },
+      { source: '/services/Pakistan', destination: '/services/', permanent: true },
+      { source: '/services/international/International', destination: '/services/international/', permanent: true },
+      { source: '/Home', destination: '/', permanent: true },
       // old blog addresses (…/blog/slug.html) -> new clean addresses
       { source: '/blog/:slug([a-z0-9-]+).html', destination: '/blog/:slug/', permanent: true },
       { source: '/index.html', destination: '/', permanent: true },
