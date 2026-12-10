@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/JsonLd';
+import ContextLinks from '@/components/ContextLinks';
 import { getBlog, getBlogs } from '@/lib/content';
 import { buildMeta, postJsonLd } from '@/lib/seo';
 import { fmtDate, WA, PHONE } from '@/lib/site';
@@ -57,6 +58,7 @@ export default async function Page({ params }) {
               </a>
             </div>
             <p className="note">This article is general information, not legal, tax or financial advice. Rules and rates change, so confirm your situation with a qualified adviser.</p>
+            <ContextLinks post={b} />
             {b.related && b.related.length > 0 && (
               <div className="rel">
                 <h3>Related services</h3>
