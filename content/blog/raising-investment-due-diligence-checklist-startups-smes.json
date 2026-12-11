@@ -1,0 +1,54 @@
+{
+ "slug": "raising-investment-due-diligence-checklist-startups-smes",
+ "title": "Raising Investment: Due Diligence Checklist for Startups and Growth SMEs",
+ "description": "Prepare for angel investors, VCs or Gulf strategic partners with a clean cap table, assigned IP, filed taxes and reliable financial statements.",
+ "category": "Business Strategy",
+ "date": "2026-12-11",
+ "updated": "2026-12-11",
+ "lead": "Prepare for angel investors, VCs or Gulf strategic partners with a clean cap table, assigned IP, filed taxes and reliable financial statements.",
+ "body": "<div class=\"callout\"><p><strong>Short answer</strong></p><p>Deals often stall in due diligence, not in the pitch. Investors look for a clean cap table recorded with SECP, assigned intellectual property, filed tax returns and reliable financial statements. Preparing these documents before you raise shortens the process and protects your valuation.</p></div><p>Whether you plan to raise from angels, a regional venture fund or a Gulf family office, investors check the same three areas: who owns the company, whether it is compliant, and whether the numbers are real. This checklist helps you prepare each one.</p><h2>1. Legal and corporate hygiene</h2><ul><li>Every share allotment and transfer is recorded and filed with SECP as the law requires, with board minutes. See <a href=\"/blog/company-secretarial-services-board-meetings-minutes-statutory-registers/\">company secretarial services</a>.</li><li>Founder equity has a written vesting schedule, agreed by all founders.</li><li>Code, designs and brand created by employees and contractors are legally assigned to the company.</li><li>Any promised equity, even by handshake, is written down and resolved.</li></ul><h2>2. Structure for international investors</h2><p>Some foreign investors prefer to invest into a holding company in a jurisdiction they know, such as the US or UAE, which then owns the Pakistani operating company. Others invest directly. The choice has tax, repatriation and legal consequences, so take advice first. Compare our guides to a <a href=\"/services/international/us/\">US LLC</a>, <a href=\"/services/international/uae/\">UAE company set-up</a> and <a href=\"/international-business-consultants-pakistan/\">international structuring</a>.</p><h2>3. Financial metrics investors check first</h2><p>Be ready to explain gross margin, customer acquisition cost, customer lifetime value, revenue retention and monthly burn, with a model that ties to your actual accounts. Estimate your company's value with the <a href=\"/desk/cfo/business-valuation-estimator-pakistan/\">Business Valuation Estimator</a>, understand your funding cost with the <a href=\"/desk/cfo/wacc-cost-of-capital-calculator-pakistan/\">WACC calculator</a>, and check your fundamentals with the <a href=\"/desk/cfo/business-health-check-pakistan/\">Business Health Check</a>.</p><h2>4. Tax and regulatory file</h2><p>Confirm you are on the Active Taxpayer List, withholding statements are filed and any notices are resolved. IT exporters should hold PSEB registration; see our <a href=\"/blog/pseb-registration-it-companies-freelancers-pakistan/\">PSEB guide</a>. Register trademarks early: <a href=\"/blog/trademark-registration-pakistan-ipo-procedure-and-renewal/\">trademark registration in Pakistan</a>.</p><div class=\"tw\"><table><thead><tr><th>Due diligence area</th><th>Documents investors ask for</th><th>Common deal-breaker</th></tr></thead><tbody><tr><td>Corporate and cap table</td><td>SECP incorporation documents, share register, board minutes, share certificates</td><td>Unrecorded handshake equity promises</td></tr><tr><td>Tax and regulatory</td><td>ATL status, withholding compliance, PSEB and trademark certificates</td><td>Pending notices or unfiled returns</td></tr><tr><td>Financials</td><td>Audited or reviewed accounts, management reports, a forecast model</td><td>Personal expenses mixed into company accounts</td></tr></tbody></table></div><h2>Frequently asked questions</h2><h3>How is an early-stage startup valued?</h3><p>Usually by negotiation, based on traction, team, market and comparable deals rather than past profit. Instruments such as SAFEs or convertible notes defer the valuation to a later round. Take legal advice before signing any of them.</p><h3>Why register a trademark before fundraising?</h3><p>Investors check who owns the brand. A registered mark, or at least a filed application, shows the company owns it. See our trademark guide.</p><h3>Should an investor fund the Pakistani company directly?</h3><p>Some do, some prefer a holding company in another jurisdiction. The right structure depends on the investor, tax and legal advice. Do not restructure only to look attractive.</p><h3>What financial statements will investors ask for?</h3><p>Usually recent financial statements, a monthly management pack, a cash-flow forecast and a model. Audited or reviewed accounts build confidence.</p><h3>What kills deals most often?</h3><p>Unclear ownership of shares, unfiled tax returns, missing intellectual property assignments and personal expenses mixed into company accounts.</p><h2>How BIZEASE SOLUTIONS can help</h2><p>We prepare your company records, financial statements and models so due diligence moves quickly. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p>",
+ "tags": "#Fundraising #DueDiligence #Startup #CapTable #Investors",
+ "faqs": [
+  {
+   "q": "How is an early-stage startup valued?",
+   "a": "Usually by negotiation, based on traction, team, market and comparable deals rather than past profit. Instruments such as SAFEs or convertible notes defer the valuation to a later round. Take legal advice before signing any of them."
+  },
+  {
+   "q": "Why register a trademark before fundraising?",
+   "a": "Investors check who owns the brand. A registered mark, or at least a filed application, shows the company owns it. See our trademark guide."
+  },
+  {
+   "q": "Should an investor fund the Pakistani company directly?",
+   "a": "Some do, some prefer a holding company in another jurisdiction. The right structure depends on the investor, tax and legal advice. Do not restructure only to look attractive."
+  },
+  {
+   "q": "What financial statements will investors ask for?",
+   "a": "Usually recent financial statements, a monthly management pack, a cash-flow forecast and a model. Audited or reviewed accounts build confidence."
+  },
+  {
+   "q": "What kills deals most often?",
+   "a": "Unclear ownership of shares, unfiled tax returns, missing intellectual property assignments and personal expenses mixed into company accounts."
+  }
+ ],
+ "related": [
+  {
+   "href": "/company-registration-pakistan/",
+   "cat": "Service",
+   "title": "Company Registration",
+   "desc": "Register a company with SECP and set up tax registrations."
+  },
+  {
+   "href": "/audit-services-pakistan/",
+   "cat": "Service",
+   "title": "Audit Services",
+   "desc": "Audit preparation and coordination with qualified audit firms."
+  },
+  {
+   "href": "/business-consultancy-pakistan/",
+   "cat": "Service",
+   "title": "Business Consultancy",
+   "desc": "Business plans, strategy, and company profiles."
+  }
+ ],
+ "published": true
+}

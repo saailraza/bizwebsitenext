@@ -1,0 +1,54 @@
+{
+ "slug": "entrepreneur-first-90-days-legal-tax-checklist",
+ "title": "The Entrepreneur's First 90 Days: Legal, Tax and Financial Checklist",
+ "description": "A 90-day launch checklist for first-time entrepreneurs in Pakistan: entity choice, SECP registration, NTN, bank account and bookkeeping.",
+ "category": "Pakistan Business",
+ "date": "2026-12-11",
+ "updated": "2026-12-11",
+ "lead": "A 90-day launch checklist for first-time entrepreneurs in Pakistan: entity choice, SECP registration, NTN, bank account and bookkeeping.",
+ "body": "<div class=\"callout\"><p><strong>Short answer</strong></p><p>A good launch order is: choose the legal structure, register with SECP, get an NTN and check Active Taxpayer List status, register for sales tax if it applies, open a company bank account and start bookkeeping from the first transaction. Founders should also sign a written agreement on equity, roles and intellectual property.</p></div><p>The first 90 days decide how clean your records and your relationships will be for years. Most costly mistakes are not clever errors. They are shortcuts: a verbal 50/50 deal, client money in a personal account, or missing monthly statements. This checklist puts the steps in order.</p><h2>Days 1 to 30: structure and co-founder protection</h2><ul><li><strong>Choose the structure.</strong> A solo founder can use a Single Member Company; two or more founders usually use a Private Limited company. Compare in <a href=\"/blog/smc-vs-private-limited-vs-aop-pakistan-which-structure/\">SMC vs Private Limited vs AOP</a> and in the <a href=\"/blog/sole-proprietorship-vs-partnership-vs-private-limited-company-pakistan/\">structure comparison</a>.</li><li><strong>Register with SECP.</strong> Follow our <a href=\"/blog/how-to-register-a-company-in-pakistan-secp/\">step-by-step registration guide</a>.</li><li><strong>Write a founders' agreement.</strong> Equity split, vesting, decision rights, what happens if someone leaves, and assignment of any code, designs or brand to the company.</li></ul><h2>Days 31 to 60: tax registration and banking</h2><ul><li>Get the company NTN and confirm it is on the Active Taxpayer List. See <a href=\"/blog/ntn-registration-and-active-taxpayer-list-pakistan/\">NTN and ATL</a>. The FBR card shows higher withholding for non-filers on most lines.</li><li>Register with the provincial authority or FBR for sales tax where your activity needs it. See <a href=\"/blog/sales-tax-pakistan-fbr-pra-srb-guide/\">who taxes what</a>.</li><li>IT exporters should consider <a href=\"/blog/pseb-registration-it-companies-freelancers-pakistan/\">PSEB registration</a>.</li><li>Open a company bank account in the company's name.</li></ul><h2>Days 61 to 90: financial discipline</h2><ul><li>Set up the chart of accounts and an invoicing system.</li><li>Keep owner drawings separate from business expenses.</li><li>Track cash balance, gross margin and monthly spend. Use the <a href=\"/desk/cfo/startup-cost-estimator-pakistan/\">Startup Cost Estimator</a> and the <a href=\"/desk/cfo/budget-planner-pakistan/\">Budget Planner</a>.</li><li>Put payroll and withholding deadlines on a calendar. See the <a href=\"/desk/compliance/pakistan-compliance-calendar/\">compliance calendar</a>.</li></ul><div class=\"tw\"><table><thead><tr><th>Phase</th><th>Core deliverables</th><th>Costly mistake to avoid</th></tr></thead><tbody><tr><td>Days 1 to 30</td><td>Name reservation, SECP incorporation, constitution documents, founders' agreement</td><td>Verbal 50/50 partnership with no exit terms</td></tr><tr><td>Days 31 to 60</td><td>Company bank account, NTN and ATL, sales tax or PSEB if relevant</td><td>Receiving client payments in a personal account</td></tr><tr><td>Days 61 to 90</td><td>Chart of accounts, invoicing, payroll and withholding routine</td><td>Missing monthly withholding statements</td></tr></tbody></table></div><h2>Frequently asked questions</h2><h3>How long does SECP company registration take?</h3><p>SECP's own pages that we read do not state a fixed time, so we do not promise one. It depends on name approval and on how complete your documents are.</p><h3>Should a solo founder use an SMC or a Private Limited company?</h3><p>A Single Member Company has one owner. A Private Limited company needs more members. See our comparison of SMC, Private Limited and AOP to choose.</p><h3>Should a startup register for sales tax immediately?</h3><p>Only when the law requires it for your activity. Goods are mainly federal and services are mainly provincial, so check the authority for your service before you invoice with tax.</p><h3>Do I need a shareholders' agreement?</h3><p>If there is more than one founder, yes. Put equity, roles, vesting, exit and ownership of intellectual property in writing. Have a lawyer review it.</p><h3>What is the first thing to do after incorporation?</h3><p>Open a company bank account and register for tax, then set up bookkeeping so the first invoice is recorded properly.</p><h2>How BIZEASE SOLUTIONS can help</h2><p>We register your company, set up NTN and tax registrations, and start your bookkeeping in the right order. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><h2>Sources</h2><ul><li><a href=\"https://secp.gov.pk/company-formation/stepwise-procedure-for-online-company-incorporation\" rel=\"noopener\">SECP: stepwise procedure for online company incorporation</a></li><li><a href=\"https://www.fbr.gov.pk\" rel=\"noopener\">FBR Withholding Tax Rates Card (updated up to 30 June 2026)</a></li></ul><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p>",
+ "tags": "#Startup #FirstDays #SECP #NTN #Bookkeeping",
+ "faqs": [
+  {
+   "q": "How long does SECP company registration take?",
+   "a": "SECP's own pages that we read do not state a fixed time, so we do not promise one. It depends on name approval and on how complete your documents are."
+  },
+  {
+   "q": "Should a solo founder use an SMC or a Private Limited company?",
+   "a": "A Single Member Company has one owner. A Private Limited company needs more members. See our comparison of SMC, Private Limited and AOP to choose."
+  },
+  {
+   "q": "Should a startup register for sales tax immediately?",
+   "a": "Only when the law requires it for your activity. Goods are mainly federal and services are mainly provincial, so check the authority for your service before you invoice with tax."
+  },
+  {
+   "q": "Do I need a shareholders' agreement?",
+   "a": "If there is more than one founder, yes. Put equity, roles, vesting, exit and ownership of intellectual property in writing. Have a lawyer review it."
+  },
+  {
+   "q": "What is the first thing to do after incorporation?",
+   "a": "Open a company bank account and register for tax, then set up bookkeeping so the first invoice is recorded properly."
+  }
+ ],
+ "related": [
+  {
+   "href": "/company-registration-pakistan/",
+   "cat": "Service",
+   "title": "Company Registration",
+   "desc": "Register a company with SECP and set up tax registrations."
+  },
+  {
+   "href": "/ntn-registration-pakistan/",
+   "cat": "Service",
+   "title": "NTN Registration",
+   "desc": "NTN, Active Taxpayer List and tax registrations."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  }
+ ],
+ "published": true
+}
