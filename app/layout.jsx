@@ -1,6 +1,7 @@
 import { ORIGIN } from '@/lib/site';
 import { getJobs, getApps } from '@/lib/content';
 import { safeJson } from '@/lib/site';
+import { OG_IMAGE } from '@/lib/seo';
 
 export const metadata = {
   metadataBase: new URL(ORIGIN),
@@ -18,6 +19,17 @@ export const metadata = {
     apple: '/apple-touch-icon.png',
   },
   manifest: '/site.webmanifest',
+  // fallback preview for any page that does not set its own (404, etc.)
+  openGraph: {
+    type: 'website',
+    siteName: 'BIZEASE SOLUTIONS',
+    locale: 'en_PK',
+    title: 'BIZEASE SOLUTIONS | Tax, Accounting, Audit, ERP and Company Registration',
+    description: 'BIZEASE SOLUTIONS, Islamabad: tax, accounting, audit, ERP and company registration in Pakistan and worldwide.',
+    url: ORIGIN + '/',
+    images: [{ url: OG_IMAGE, secureUrl: OG_IMAGE, type: 'image/png', width: 1200, height: 630, alt: 'BIZEASE SOLUTIONS' }],
+  },
+  twitter: { card: 'summary_large_image', images: [OG_IMAGE] },
   other: { 'geo.region': 'PK-IS', 'geo.placename': 'Islamabad' },
 };
 
