@@ -1,0 +1,46 @@
+{
+ "slug": "registered-for-sales-tax-in-december-can-you-claim-november-input-tax-section-59",
+ "title": "Registered for Sales Tax in December? Can You Claim November Input Tax? (Section 59)",
+ "description": "If you got your FBR sales tax registration in December 2026, can you claim November purchases? The section 59 rule on stock held at registration explained.",
+ "category": "Pakistan Taxation",
+ "date": "2026-12-01",
+ "updated": "2026-12-01",
+ "lead": "If you got your FBR sales tax registration in December 2026, can you claim November purchases? The section 59 rule on stock held at registration explained.",
+ "body": "<div class=\"callout\"><p><strong>Short answer</strong></p><p>Generally you cannot claim input tax on goods or services used before your registration. Section 59 of the Sales Tax Act is a limited exception for unsold stock: domestic purchases from the 30 days before your application and imports from the 90 days before.</p></div><div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>No routine input tax claim for periods before registration.</li><li>Section 59: local purchases in the 30 days before the application, if bought from a registered person on a section 23 invoice.</li><li>Imports in the 90 days before, with the bill of entry.</li><li>Only for verifiable unsold stock on the key date.</li><li>Utilities, rent and sold goods do not qualify.</li></ul></div><h2>The rule</h2><p>PKRevenue summarises section 59 (as updated to June 2021): a person who must register under section 14, or who registers voluntarily, can treat sales tax paid on stock bought in the 30 days before the application as input tax, if the stock is verifiable and unsold on the date of compulsory registration or the date of application. For imports the period is 90 days and you need the bill of entry. Confirm against the current Act.</p><h2>Example</h2><p>You apply for registration on 5 December 2026. Goods bought from a registered supplier on 20 November, supported by a section 23 invoice and still in stock, may qualify. Goods already sold, or services such as November electricity or rent, do not.</p><h2>What to prepare</h2><ul><li>A stock list as at the registration date, matched to invoices.</li><li>Tax invoices from registered suppliers.</li><li>Bills of entry for imports.</li><li>A clear declaration in your first return, as FBR requires.</li></ul><h2>Practice tip</h2><p>Register <em>before</em> you start buying for the business. See our <a href=\"/blog/sales-tax-invoice-in-pakistan-what-it-must-contain/\">what a sales tax invoice must contain</a> and <a href=\"/blog/sales-tax-pakistan-fbr-pra-srb-guide/\">sales tax guide for FBR, PRA and SRB</a>.</p><div class=\"callout\"><p><strong>Verify before you rely on it</strong></p><p>Rates, schedules and conditions change with each Finance Act and notification. Confirm the current figure on the authority's website or with an adviser before you invoice or file. This article does not give legal or tax advice.</p></div><h2>How BIZEASE SOLUTIONS can help</h2><p>We handle registration, monthly returns, input tax reconciliation and notices. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><p>Need help? <a href=\"/contact/\">Contact BIZEASE SOLUTIONS</a> or message us on <a href=\"https://wa.me/923084535456\" rel=\"noopener\">WhatsApp +92 308 4535456</a>.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p><h2>Frequently asked questions</h2><h3>Can I claim sales tax on services paid in November?</h3><p>Generally no. Section 59 concerns stock, not services already consumed.</p><h3>Does the 30 days run from registration or application?</h3><p>Per the summary, it runs back from the date of the application, but check the Act for your situation.</p><h3>What if my supplier was unregistered?</h3><p>The summary says purchases must be from a registered person against a section 23 invoice.</p><h2>Sources</h2><ul><li><a href=\"https://pkrevenue.com/tax-paid-on-stocks-acquired-before-registration/\" rel=\"noopener\">PKRevenue: Tax paid on stocks acquired before registration (section 59, text as updated to June 2021)</a></li><li><a href=\"https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A%20Brief%20of%20Finance%20Act%202026.pdf.coredownload.inline.pdf\" rel=\"noopener\">KPMG Pakistan: A Brief of Finance Act 2026</a></li></ul>",
+ "tags": "#SalesTax #InputTax #Section59 #FBR #Pakistan",
+ "faqs": [
+  {
+   "q": "Can I claim sales tax on services paid in November?",
+   "a": "Generally no. Section 59 concerns stock, not services already consumed."
+  },
+  {
+   "q": "Does the 30 days run from registration or application?",
+   "a": "Per the summary, it runs back from the date of the application, but check the Act for your situation."
+  },
+  {
+   "q": "What if my supplier was unregistered?",
+   "a": "The summary says purchases must be from a registered person against a section 23 invoice."
+  }
+ ],
+ "related": [
+  {
+   "href": "/tax-consultant-pakistan/",
+   "cat": "Service",
+   "title": "Tax Consultant",
+   "desc": "Income tax, sales tax, withholding tax and notices."
+  },
+  {
+   "href": "/ntn-registration-pakistan/",
+   "cat": "Service",
+   "title": "NTN Registration",
+   "desc": "NTN, Active Taxpayer List and tax registrations."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  }
+ ],
+ "published": true
+}

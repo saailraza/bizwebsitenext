@@ -1,0 +1,46 @@
+{
+ "slug": "further-tax-on-supplies-to-unregistered-buyers-section-3-1a-sales-tax",
+ "title": "Further Tax on Supplies to Unregistered Buyers: Section 3(1A) Sales Tax Explained",
+ "description": "When a registered seller must charge further tax on sales to unregistered buyers in Pakistan, and what to document to avoid disputes.",
+ "category": "Pakistan Taxation",
+ "date": "2026-12-02",
+ "updated": "2026-12-02",
+ "lead": "When a registered seller must charge further tax on sales to unregistered buyers in Pakistan, and what to document to avoid disputes.",
+ "body": "<div class=\"callout\"><p><strong>Short answer</strong></p><p>Section 3(1A) of the Sales Tax Act, 1990 charges further tax on taxable supplies to persons who are not registered. The commonly cited rate is 4%, with exclusions notified by SRO, so check which of your supplies are covered.</p></div><div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>Further tax applies on taxable supplies to unregistered persons.</li><li>The rate is commonly cited as 4% on top of the standard rate; confirm the current figure.</li><li>Exclusions exist by notification, for example for certain retail-price goods.</li><li>Record the buyer's CNIC or NTN on invoices.</li></ul></div><h2>The rule</h2><p>Where a registered person supplies taxable goods to an unregistered person, section 3(1A) charges further tax in addition to the standard tax. The rate and exclusions are set in the Act and notifications, so confirm them from the FBR text.</p><h2>Typical exclusions</h2><ul><li>Goods taxed on retail price under the Third Schedule are commonly excluded, because tax is charged at the retail stage.</li><li>Supplies to the government and certain other persons may be excluded by notification.</li><li>Zero-rated and exempt supplies are outside the charge.</li></ul><h2>Documentation</h2><p>Record buyer details on the tax invoice, and see <a href=\"/blog/sales-tax-invoice-in-pakistan-what-it-must-contain/\">what a sales tax invoice must contain</a>. Misclassifying a buyer as registered when the registration is inactive can lead to input tax disputes. Check the buyer's status on FBR's list before invoicing.</p><div class=\"callout\"><p><strong>Verify before you rely on it</strong></p><p>Rates, schedules and conditions change with each Finance Act and notification. Confirm the current figure on the authority's website or with an adviser before you invoice or file. This article does not give legal or tax advice.</p></div><h2>How BIZEASE SOLUTIONS can help</h2><p>We handle registration, monthly returns, input tax reconciliation and notices. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><p>Need help? <a href=\"/contact/\">Contact BIZEASE SOLUTIONS</a> or message us on <a href=\"https://wa.me/923084535456\" rel=\"noopener\">WhatsApp +92 308 4535456</a>.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p><h2>Frequently asked questions</h2><h3>Who pays further tax?</h3><p>The registered seller charges it to the unregistered buyer, who bears it.</p><h3>Does it apply to retail customers?</h3><p>Retail-price goods and walk-in consumers are usually dealt with differently. Check the exclusion that applies.</p><h3>How do I check a buyer's status?</h3><p>Use FBR's online active taxpayer verification before you invoice.</p><h2>Sources</h2><ul><li><a href=\"https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf\" rel=\"noopener\">FBR: Sales Tax Act 1990 updated to 30.06.2026</a></li><li><a href=\"https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A%20Brief%20of%20Finance%20Act%202026.pdf.coredownload.inline.pdf\" rel=\"noopener\">KPMG Pakistan: A Brief of Finance Act 2026</a></li></ul>",
+ "tags": "#SalesTax #FurtherTax #Section3 #FBR #Pakistan",
+ "faqs": [
+  {
+   "q": "Who pays further tax?",
+   "a": "The registered seller charges it to the unregistered buyer, who bears it."
+  },
+  {
+   "q": "Does it apply to retail customers?",
+   "a": "Retail-price goods and walk-in consumers are usually dealt with differently. Check the exclusion that applies."
+  },
+  {
+   "q": "How do I check a buyer's status?",
+   "a": "Use FBR's online active taxpayer verification before you invoice."
+  }
+ ],
+ "related": [
+  {
+   "href": "/tax-consultant-pakistan/",
+   "cat": "Service",
+   "title": "Tax Consultant",
+   "desc": "Income tax, sales tax, withholding tax and notices."
+  },
+  {
+   "href": "/ntn-registration-pakistan/",
+   "cat": "Service",
+   "title": "NTN Registration",
+   "desc": "NTN, Active Taxpayer List and tax registrations."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  }
+ ],
+ "published": true
+}

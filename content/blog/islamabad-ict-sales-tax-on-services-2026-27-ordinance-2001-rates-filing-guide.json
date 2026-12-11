@@ -1,0 +1,46 @@
+{
+ "slug": "islamabad-ict-sales-tax-on-services-2026-27-ordinance-2001-rates-filing-guide",
+ "title": "Islamabad (ICT) Sales Tax on Services 2026-27: Ordinance 2001, Rates and Filing Guide",
+ "description": "A guide to sales tax on services in the Islamabad Capital Territory: who administers it, how registration and returns work, and the e-invoicing extension in S.R.O. 1666(I)/2026.",
+ "category": "Pakistan Taxation",
+ "date": "2026-12-02",
+ "updated": "2026-12-02",
+ "lead": "A guide to sales tax on services in the Islamabad Capital Territory: who administers it, how registration and returns work, and the e-invoicing extension in S.R.O. 1666(I)/2026.",
+ "body": "<div class=\"callout\"><p><strong>Short answer</strong></p><p>Services rendered in Islamabad are taxed under the Islamabad Capital Territory (Tax on Services) Ordinance, 2001 and administered by the FBR. S.R.O. 1666(I)/2026 extended e-invoicing to services taxable in Islamabad.</p></div><div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>ICT services tax is administered by FBR, not a provincial authority.</li><li>The standard rate in our source material is 15%; confirm on FBR's current tables.</li><li>S.R.O. 1666(I)/2026 (29 September 2026) extended e-invoicing rules to ICT services.</li><li>Filing is monthly through FBR's system.</li></ul></div><h2>Who administers it</h2><p>Unlike the four provinces, services in Islamabad are taxed under the ICT Ordinance, 2001 and handled by FBR. If you serve clients in several places, see our <a href=\"/blog/sales-tax-pakistan-fbr-pra-srb-guide/\">sales tax guide for FBR, PRA and SRB</a>.</p><h2>Rates</h2><p>The standard rate quoted in our source package is 15%, with lower or higher rates for specific categories such as restaurants paid digitally and telecom. We could not confirm each category from an official source, so use FBR's current table before invoicing.</p><h2>E-invoicing for ICT services</h2><p>S.R.O. 1666(I)/2026, issued on 29 September 2026, extended the e-invoicing rules to services taxable under the ICT Ordinance. Where sales tax, FED and ICT services tax apply to one transaction, one e-invoice with separate particulars is enough. Persons already integrated need no separate technical integration. See <a href=\"/blog/fbr-digital-invoicing-in-pakistan-2026-guide-rules-penalties-and-integration-steps/\">FBR digital invoicing guide</a>.</p><h2>Compliance basics</h2><p>Keep tax invoices, file monthly and reconcile withholding certificates. See <a href=\"/blog/fbr-due-dates-in-pakistan-income-tax-sales-tax-and-withholding/\">FBR due dates</a>.</p><div class=\"callout\"><p><strong>Verify before you rely on it</strong></p><p>Rates, schedules and conditions change with each Finance Act and notification. Confirm the current figure on the authority's website or with an adviser before you invoice or file. This article does not give legal or tax advice.</p></div><h2>How BIZEASE SOLUTIONS can help</h2><p>We handle registration, monthly returns, input tax reconciliation and notices. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><p>Need help? <a href=\"/contact/\">Contact BIZEASE SOLUTIONS</a> or message us on <a href=\"https://wa.me/923084535456\" rel=\"noopener\">WhatsApp +92 308 4535456</a>.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p><h2>Frequently asked questions</h2><h3>Do I register with FBR or a province?</h3><p>If your taxable services are rendered in Islamabad, FBR administers the tax under the Ordinance. Services elsewhere may fall under a provincial authority.</p><h3>Are exports of IT services taxed?</h3><p>Export treatment depends on conditions in the law and notifications. Ask us for your case.</p><h3>Is the rate the same as Punjab?</h3><p>No. Rates differ by jurisdiction. See our Punjab articles.</p><h2>Sources</h2><ul><li><a href=\"https://lookuptax.com/tax-changes/pakistan/sro-1666-2026-einvoicing-fed-ict-services\" rel=\"noopener\">S.R.O. 1666(I)/2026 summary (LookupTax)</a></li><li><a href=\"https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A-Brief-of-Provincial-Tax-Laws-2026.pdf.coredownload.inline.pdf\" rel=\"noopener\">KPMG Pakistan: A Brief of Provincial Tax Laws 2026</a></li></ul>",
+ "tags": "#ICT #SalesTaxOnServices #Islamabad #FBR #Pakistan",
+ "faqs": [
+  {
+   "q": "Do I register with FBR or a province?",
+   "a": "If your taxable services are rendered in Islamabad, FBR administers the tax under the Ordinance. Services elsewhere may fall under a provincial authority."
+  },
+  {
+   "q": "Are exports of IT services taxed?",
+   "a": "Export treatment depends on conditions in the law and notifications. Ask us for your case."
+  },
+  {
+   "q": "Is the rate the same as Punjab?",
+   "a": "No. Rates differ by jurisdiction. See our Punjab articles."
+  }
+ ],
+ "related": [
+  {
+   "href": "/tax-consultant-pakistan/",
+   "cat": "Service",
+   "title": "Tax Consultant",
+   "desc": "Income tax, sales tax, withholding tax and notices."
+  },
+  {
+   "href": "/ntn-registration-pakistan/",
+   "cat": "Service",
+   "title": "NTN Registration",
+   "desc": "NTN, Active Taxpayer List and tax registrations."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  }
+ ],
+ "published": true
+}

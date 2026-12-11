@@ -1,0 +1,46 @@
+{
+ "slug": "section-8b-input-tax-adjustment-limit-sales-tax-act-finance-act-2026",
+ "title": "Section 8B: Input Tax Adjustment Limit Under the Sales Tax Act and the Finance Act 2026",
+ "description": "Why your sales tax payable may not fall to zero even with high purchases: the section 8B cap on input tax adjustment and the Finance Act 2026 change.",
+ "category": "Pakistan Taxation",
+ "date": "2026-12-01",
+ "updated": "2026-12-01",
+ "lead": "Why your sales tax payable may not fall to zero even with high purchases: the section 8B cap on input tax adjustment and the Finance Act 2026 change.",
+ "body": "<div class=\"callout\"><p><strong>Short answer</strong></p><p>Section 8B limits how much input tax a registered person can adjust against output tax in a period. The Finance Act 2026 added a proviso that lets the FBR raise or lower the limit based on compliance with digital invoicing and monitoring systems.</p></div><div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>Section 8B caps adjustable input tax at a percentage of output tax.</li><li>We confirm the 2026 change: a proviso lets the Board raise or lower the limit based on compliance with e-invoicing, POS or monitoring.</li><li>Unadjusted input tax is generally carried forward.</li><li>Check which supplies are outside the cap.</li></ul></div><h2>How the cap works</h2><p>Section 8B(1) of the Sales Tax Act, 1990 restricts the input tax a registered person may adjust in a tax period to a set share of output tax; the balance is carried forward. We state the principle without quoting a percentage because limits and exclusions have changed by notification over the years. Check the current text.</p><h2>What changed in 2026</h2><p>KPMG's Finance Act 2026 brief records a new proviso to section 8B(1) that allows the Board to raise or lower the adjustable limit for a registered person based on compliance with production monitoring, digital invoicing, e-bility or POS systems. In practice, integration can affect your cash tax.</p><h2>Planning</h2><ul><li>Forecast cash for the minimum payable each month.</li><li>Track the carried-forward balance on your ledger.</li><li>Keep integration records handy.</li></ul><p>See <a href=\"/blog/fbr-digital-invoicing-in-pakistan-2026-guide-rules-penalties-and-integration-steps/\">FBR digital invoicing guide</a> and <a href=\"/blog/sales-tax-pakistan-fbr-pra-srb-guide/\">sales tax guide for FBR, PRA and SRB</a>.</p><div class=\"callout\"><p><strong>Verify before you rely on it</strong></p><p>Rates, schedules and conditions change with each Finance Act and notification. Confirm the current figure on the authority's website or with an adviser before you invoice or file. This article does not give legal or tax advice.</p></div><h2>How BIZEASE SOLUTIONS can help</h2><p>We handle registration, monthly returns, input tax reconciliation and notices. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><p>Need help? <a href=\"/contact/\">Contact BIZEASE SOLUTIONS</a> or message us on <a href=\"https://wa.me/923084535456\" rel=\"noopener\">WhatsApp +92 308 4535456</a>.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p><h2>Frequently asked questions</h2><h3>Is the cap the same for all sectors?</h3><p>No. Exclusions and different limits have applied to specified categories. Check the notification for your sector.</p><h3>Does a refund apply to the carried-forward amount?</h3><p>Refund rules are separate from the cap, for example for zero-rated supplies. Ask your adviser.</p><h3>Can the limit change during the year?</h3><p>The 2026 proviso suggests the Board can adjust it for a registered person. Watch FBR notices.</p><h2>Sources</h2><ul><li><a href=\"https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A%20Brief%20of%20Finance%20Act%202026.pdf.coredownload.inline.pdf\" rel=\"noopener\">KPMG Pakistan: A Brief of Finance Act 2026</a></li><li><a href=\"https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf\" rel=\"noopener\">FBR: Sales Tax Act 1990 updated to 30.06.2026</a></li></ul>",
+ "tags": "#SalesTax #Section8B #InputTax #FinanceAct2026 #Pakistan",
+ "faqs": [
+  {
+   "q": "Is the cap the same for all sectors?",
+   "a": "No. Exclusions and different limits have applied to specified categories. Check the notification for your sector."
+  },
+  {
+   "q": "Does a refund apply to the carried-forward amount?",
+   "a": "Refund rules are separate from the cap, for example for zero-rated supplies. Ask your adviser."
+  },
+  {
+   "q": "Can the limit change during the year?",
+   "a": "The 2026 proviso suggests the Board can adjust it for a registered person. Watch FBR notices."
+  }
+ ],
+ "related": [
+  {
+   "href": "/tax-consultant-pakistan/",
+   "cat": "Service",
+   "title": "Tax Consultant",
+   "desc": "Income tax, sales tax, withholding tax and notices."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  },
+  {
+   "href": "/audit-services-pakistan/",
+   "cat": "Service",
+   "title": "Audit Services",
+   "desc": "Audit preparation and coordination with qualified audit firms."
+  }
+ ],
+ "published": true
+}

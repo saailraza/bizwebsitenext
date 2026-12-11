@@ -1,0 +1,54 @@
+{
+ "slug": "fbr-digital-invoicing-in-pakistan-2026-guide-rules-penalties-and-integration-steps",
+ "title": "FBR Digital Invoicing in Pakistan (2026 Guide): Rules, Risks and Integration Steps",
+ "description": "A practical guide to FBR e-invoicing: who is covered, four integration steps, the 72-hour correction rule and the risks of not integrating.",
+ "category": "Accounting & Technology",
+ "date": "2026-12-09",
+ "updated": "2026-12-09",
+ "lead": "A practical guide to FBR e-invoicing: who is covered, four integration steps, the 72-hour correction rule and the risks of not integrating.",
+ "body": "<div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>E-invoicing rules are in Chapter XIV of the Sales Tax Rules, 2006 and now extend to FED and Islamabad services.</li><li>Fix errors within 72 hours (STGO 01 of 2026).</li><li>Finance Act 2026 can allow suspension or blacklisting for failing to integrate.</li><li>Section 64D offers a 10% credit on eligible integration spend, with conditions.</li></ul></div><p>Pakistan's tax administration is moving to real-time visibility of invoices. This guide turns the rules into a practical integration plan for owners and accountants.</p><h2>Who is covered</h2><p>E-invoicing began with notified categories and has widened through 2026. S.R.O. 1666(I)/2026, issued on 29 September 2026, extended the rules to invoices under the Federal Excise Act and to services taxable in Islamabad. Read the notification for your sector, because scope is defined by notification.</p><h2>Four steps to integrate</h2><ol><li><strong>Audit your software.</strong> Check whether your ERP, POS or cloud accounting tool can exchange data through an API, or whether you need an upgrade.</li><li><strong>Choose PRAL or an integrator.</strong> Profit by Pakistan Today reported on 1 April 2026 that FBR allows multiple integrators.</li><li><strong>Test before go-live.</strong> Map item codes, tax rates and buyer NTN or CNIC details, and test in the sandbox.</li><li><strong>Go live and keep records.</strong> Keep integration records and vendor invoices; they support a section 64D claim and any later audit.</li></ol><h2>Risks of not integrating</h2><p>KPMG's Finance Act 2026 brief says registrations can be de-registered, blacklisted or suspended for failing to integrate with the e-invoicing system. Buyers dealing with a non-compliant supplier may face questions on input tax, so check your suppliers too.</p><p>See the detailed <a href=\"/blog/fbr-e-invoicing-sro-1666-2026-72-hour-rule-and-section-64d-tax-credit/\">SRO 1666 and section 64D article</a>, and our guide to <a href=\"/blog/sales-tax-invoice-in-pakistan-what-it-must-contain/\">what a sales tax invoice must contain</a>. You can also try the <a href=\"/desk/documents/sales-tax-invoice-generator-pakistan/\">sales tax invoice generator</a>.</p><h2>How BIZEASE SOLUTIONS can help</h2><p>We assess readiness, map your catalogue and support integration and monthly reconciliation. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><p>Questions about this? <a href=\"/contact/\">Contact BIZEASE SOLUTIONS</a> or message us on <a href=\"https://wa.me/923084535456\" rel=\"noopener\">WhatsApp +92 308 4535456</a>.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p><h2>Frequently asked questions</h2><h3>Who must integrate?</h3><p>Persons notified under the Sales Tax Rules, 2006, including those extended by S.R.O. 1666(I)/2026 for Federal Excise and Islamabad services. Check the notification that applies to your registration.</p><h3>Can I use an integrator?</h3><p>FBR has allowed multiple integrators, according to Profit by Pakistan Today (1 April 2026). Choose one that is approved and fits your software.</p><h3>What if my invoice is wrong?</h3><p>STGO 01 of 2026 allows correction through the FBR system within 72 hours for a bona fide mistake. After that you need the Commissioner's prior approval.</p><h3>What happens if I do not integrate?</h3><p>The Finance Act 2026 allows de-registration, blacklisting or suspension of registrations for failing to integrate e-invoicing, according to KPMG's brief. Other penalties may apply under the law.</p><h3>Do I need correct HS codes?</h3><p>Yes, correct item codes and tax rates reduce rejections and disputes. Map your catalogue before go-live.</p><h2>Sources</h2><ul><li><a href=\"https://lookuptax.com/tax-changes/pakistan/sro-1666-2026-einvoicing-fed-ict-services\" rel=\"noopener\">FBR S.R.O. 1666(I)/2026 summary (LookupTax, 29 September 2026)</a></li><li><a href=\"https://download1.fbr.gov.pk/Docs/2026331133557466STGO01of2026.pdf\" rel=\"noopener\">FBR Sales Tax General Order 01 of 2026 (30 March 2026)</a></li><li><a href=\"https://pkrevenue.com/fbr-10-percent-tax-credit-digital-integration-2027/\" rel=\"noopener\">PKRevenue: FBR grants 10% tax credit for online system integration in Tax Year 2027</a></li><li><a href=\"https://pkrevenue.com/fbr-tax-credit-integration-conditions-2026/\" rel=\"noopener\">PKRevenue: FBR sets conditions for tax credit on integration (26 October 2026)</a></li><li><a href=\"https://profit.pakistantoday.com.pk/2026/04/01/fbr-allows-multiple-integrators-for-e-invoicing-integration/\" rel=\"noopener\">Profit by Pakistan Today: FBR allows multiple integrators</a></li></ul>",
+ "tags": "#EInvoicing #FBR #PRAL #POS #Pakistan",
+ "faqs": [
+  {
+   "q": "Who must integrate?",
+   "a": "Persons notified under the Sales Tax Rules, 2006, including those extended by S.R.O. 1666(I)/2026 for Federal Excise and Islamabad services. Check the notification that applies to your registration."
+  },
+  {
+   "q": "Can I use an integrator?",
+   "a": "FBR has allowed multiple integrators, according to Profit by Pakistan Today (1 April 2026). Choose one that is approved and fits your software."
+  },
+  {
+   "q": "What if my invoice is wrong?",
+   "a": "STGO 01 of 2026 allows correction through the FBR system within 72 hours for a bona fide mistake. After that you need the Commissioner's prior approval."
+  },
+  {
+   "q": "What happens if I do not integrate?",
+   "a": "The Finance Act 2026 allows de-registration, blacklisting or suspension of registrations for failing to integrate e-invoicing, according to KPMG's brief. Other penalties may apply under the law."
+  },
+  {
+   "q": "Do I need correct HS codes?",
+   "a": "Yes, correct item codes and tax rates reduce rejections and disputes. Map your catalogue before go-live."
+  }
+ ],
+ "related": [
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  },
+  {
+   "href": "/tax-consultant-pakistan/",
+   "cat": "Service",
+   "title": "Tax Consultant",
+   "desc": "Income tax, sales tax, withholding tax and notices."
+  },
+  {
+   "href": "/business-consultancy-pakistan/",
+   "cat": "Service",
+   "title": "Business Consultancy",
+   "desc": "Business plans, strategy, and company profiles."
+  }
+ ],
+ "published": true
+}

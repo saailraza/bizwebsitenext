@@ -1,0 +1,54 @@
+{
+ "slug": "tax-regimes-in-pakistan-normal-minimum-final-adjustable-tax-guide",
+ "title": "Tax Regimes in Pakistan Explained: Normal, Minimum, Final and Adjustable Tax",
+ "description": "A simple guide to normal, minimum (section 113), final and adjustable tax in Pakistan with examples and a comparison table.",
+ "category": "Pakistan Taxation",
+ "date": "2026-12-07",
+ "updated": "2026-12-07",
+ "lead": "A simple guide to normal, minimum (section 113), final and adjustable tax in Pakistan with examples and a comparison table.",
+ "body": "<div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>Normal tax is charged on net taxable income.</li><li>Minimum tax (section 113) is charged on turnover when it exceeds normal tax; the excess is generally carried forward.</li><li>Final tax is full and final: no expense deductions and no refund.</li><li>Adjustable tax is advance tax credited on your return.</li><li>Check the section printed on every withholding certificate.</li></ul></div><p>Many owners assume tax deducted at source is either lost for ever or fully refundable. In Pakistan the answer depends on the regime under the Income Tax Ordinance, 2001. This guide explains the four terms you will meet on your certificates and return.</p><h2>Normal tax regime</h2><p>Tax is charged on net taxable income, meaning revenue less allowable expenses and depreciation. Example: revenue Rs 10,000,000, allowable expenses Rs 7,000,000, taxable income Rs 3,000,000.</p><h2>Minimum tax (section 113)</h2><p>Where normal tax is lower than a percentage of turnover, the higher amount applies. The Finance Act 2026 brief lists section 113 rates from 0.25% to 1.25% depending on the category. Illustration: if normal tax is Rs 50,000 but minimum tax is Rs 200,000, you pay Rs 200,000 and the excess of Rs 150,000 is generally carried forward.</p><h2>Final tax regime</h2><p>Tax deducted under a final tax provision, such as section 150 for dividends, is the full liability on that income. You cannot deduct expenses against it and you cannot claim a refund. For export of services under section 154A, see <a href=\"/blog/it-exports-freelancers-tax-pakistan/\">IT exports and freelancer tax</a>.</p><h2>Adjustable (advance) tax</h2><p>Tax withheld from salary (section 149), on electricity bills (section 235) or certain other payments is credited against your tax when you file. Excess can be refunded or carried forward.</p><div class=\"tw\"><table><thead><tr><th>Feature</th><th>Adjustable</th><th>Minimum</th><th>Final</th></tr></thead><tbody><tr><td>Expenses deductible?</td><td>Yes, under normal tax</td><td>Compared with normal tax</td><td>No</td></tr><tr><td>Refund of excess?</td><td>Yes, subject to rules</td><td>Generally carried forward</td><td>No</td></tr><tr><td>Examples</td><td>Salary, electricity</td><td>Turnover tax under section 113</td><td>Dividends (s.150), certain exports (s.154A)</td></tr></tbody></table></div><p>Details of withholding sections are in <a href=\"/blog/withholding-tax-in-pakistan-explained/\">withholding tax explained</a> and the <a href=\"/blog/pakistan-tax-rates-2026-27-quick-reference-tax-year-2027/\">tax rates reference</a>.</p><h2>How BIZEASE SOLUTIONS can help</h2><p>We map every certificate and tax line to the right regime before you file. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><p>Questions about this? <a href=\"/contact/\">Contact BIZEASE SOLUTIONS</a> or message us on <a href=\"https://wa.me/923084535456\" rel=\"noopener\">WhatsApp +92 308 4535456</a>.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p><h2>Frequently asked questions</h2><h3>What is the difference between final and adjustable tax?</h3><p>Final tax is the full liability on that income, with no expense deductions or refund. Adjustable (advance) tax is credited against your total tax when you file, so any excess can be refunded or carried forward.</p><h3>Can minimum tax be refunded?</h3><p>Not as such. Under section 113 the excess of minimum tax over normal tax is generally carried forward, subject to the rules and time limits in the law.</p><h3>Which regime applies to IT exports?</h3><p>Section 154A is the export of services provision. Rates and conditions depend on registration (for example PSEB). See our IT exports article.</p><h3>Are dividends final tax?</h3><p>Dividend income is generally taxed under section 150 as a separate block, with rates depending on the category of payer and your filer status. See the FBR rate card.</p><h3>How do I know which regime I am in?</h3><p>Check the section under which tax was deducted on your certificate and the income block on your return. A tax adviser can map it for you.</p><h2>Sources</h2><ul><li><a href=\"https://download1.fbr.gov.pk/Docs/202681113864992WithholdingTaxRatesCard2027.pdf\" rel=\"noopener\">FBR Withholding Tax Rates Card TY 2027</a></li><li><a href=\"https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A%20Brief%20of%20Finance%20Act%202026.pdf.coredownload.inline.pdf\" rel=\"noopener\">KPMG Pakistan: A Brief of Finance Act 2026</a></li></ul>",
+ "tags": "#IncomeTax #MinimumTax #FinalTax #FBR #Pakistan",
+ "faqs": [
+  {
+   "q": "What is the difference between final and adjustable tax?",
+   "a": "Final tax is the full liability on that income, with no expense deductions or refund. Adjustable (advance) tax is credited against your total tax when you file, so any excess can be refunded or carried forward."
+  },
+  {
+   "q": "Can minimum tax be refunded?",
+   "a": "Not as such. Under section 113 the excess of minimum tax over normal tax is generally carried forward, subject to the rules and time limits in the law."
+  },
+  {
+   "q": "Which regime applies to IT exports?",
+   "a": "Section 154A is the export of services provision. Rates and conditions depend on registration (for example PSEB). See our IT exports article."
+  },
+  {
+   "q": "Are dividends final tax?",
+   "a": "Dividend income is generally taxed under section 150 as a separate block, with rates depending on the category of payer and your filer status. See the FBR rate card."
+  },
+  {
+   "q": "How do I know which regime I am in?",
+   "a": "Check the section under which tax was deducted on your certificate and the income block on your return. A tax adviser can map it for you."
+  }
+ ],
+ "related": [
+  {
+   "href": "/tax-consultant-pakistan/",
+   "cat": "Service",
+   "title": "Tax Consultant",
+   "desc": "Income tax, sales tax, withholding tax and notices."
+  },
+  {
+   "href": "/ntn-registration-pakistan/",
+   "cat": "Service",
+   "title": "NTN Registration",
+   "desc": "NTN, Active Taxpayer List and tax registrations."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  }
+ ],
+ "published": true
+}

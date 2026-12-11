@@ -1,0 +1,46 @@
+{
+ "slug": "banking-channel-rule-and-blacklisted-suppliers-protect-your-input-tax-sales-tax-act",
+ "title": "Banking Channel Rule and Blacklisted Suppliers: Protect Your Input Tax in Pakistan",
+ "description": "How payments through banking channels and the status of your supplier can decide whether input tax is admissible, and what the Finance Act 2026 adds.",
+ "category": "Pakistan Taxation",
+ "date": "2026-12-02",
+ "updated": "2026-12-02",
+ "lead": "How payments through banking channels and the status of your supplier can decide whether input tax is admissible, and what the Finance Act 2026 adds.",
+ "body": "<div class=\"callout\"><p><strong>Short answer</strong></p><p>FBR can disallow input tax when payments above the prescribed limit are not made through banking channels or when the supplier is suspended or blacklisted. The Finance Act 2026 also allows de-registration, blacklisting or suspension for failing to integrate e-invoicing.</p></div><div class=\"callout\"><p><strong>Key takeaways</strong></p><ul><li>Pay suppliers through banking channels above the limit in the Act (section 73).</li><li>Check your supplier's active status before paying.</li><li>Finance Act 2026: failure to integrate e-invoicing can lead to suspension or blacklisting.</li><li>Keep invoices, bank advices and delivery records together.</li></ul></div><h2>Section 73 banking channel rule</h2><p>Section 73 of the Sales Tax Act requires specified payments above a monetary limit to be made through banking channels for the transaction to be accepted for input tax purposes. The limit and conditions have been revised over time, so use the figure in the current Act.</p><h2>Supplier status</h2><p>FBR cross-matches your input tax with your suppliers' returns. If a supplier is suspended, blacklisted or fails to deposit tax, your claim can be questioned. Verify supplier registration on FBR's system before each large payment and monitor changes.</p><h2>E-invoicing link</h2><p>KPMG's Finance Act 2026 brief says registrations can be de-registered, blacklisted or suspended for failing to integrate e-invoicing. See <a href=\"/blog/fbr-digital-invoicing-in-pakistan-2026-guide-rules-penalties-and-integration-steps/\">FBR digital invoicing guide</a>.</p><h2>Practical checklist</h2><ul><li>Pay through bank transfer or crossed instruments from your business account.</li><li>Match invoice, delivery note and bank advice.</li><li>Review supplier lists each month.</li></ul><div class=\"callout\"><p><strong>Verify before you rely on it</strong></p><p>Rates, schedules and conditions change with each Finance Act and notification. Confirm the current figure on the authority's website or with an adviser before you invoice or file. This article does not give legal or tax advice.</p></div><h2>How BIZEASE SOLUTIONS can help</h2><p>We handle registration, monthly returns, input tax reconciliation and notices. Our team in Islamabad works with owners across Pakistan. <a href=\"/contact/\">Send us your question</a> and we will tell you what applies to your case.</p><p>Need help? <a href=\"/contact/\">Contact BIZEASE SOLUTIONS</a> or message us on <a href=\"https://wa.me/923084535456\" rel=\"noopener\">WhatsApp +92 308 4535456</a>.</p><h2>A note on this article</h2><p>This article is general information for business owners and is not tax, legal, accounting or investment advice. Rules change, so please confirm your own position with a qualified adviser and the official source before you act.</p><h2>Frequently asked questions</h2><h3>Can I pay in cash for small purchases?</h3><p>The rule has a monetary limit and exceptions. Check the current limit in the Act.</p><h3>What if my supplier is blacklisted after I paid?</h3><p>Keep full records and seek advice; each case turns on dates and evidence.</p><h3>Does a bank transfer from a personal account work?</h3><p>The rule refers to your business account details. Use the account declared for the business.</p><h2>Sources</h2><ul><li><a href=\"https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/07/A%20Brief%20of%20Finance%20Act%202026.pdf.coredownload.inline.pdf\" rel=\"noopener\">KPMG Pakistan: A Brief of Finance Act 2026</a></li><li><a href=\"https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf\" rel=\"noopener\">FBR: Sales Tax Act 1990 updated to 30.06.2026</a></li></ul>",
+ "tags": "#SalesTax #Section73 #InputTax #Audit #Pakistan",
+ "faqs": [
+  {
+   "q": "Can I pay in cash for small purchases?",
+   "a": "The rule has a monetary limit and exceptions. Check the current limit in the Act."
+  },
+  {
+   "q": "What if my supplier is blacklisted after I paid?",
+   "a": "Keep full records and seek advice; each case turns on dates and evidence."
+  },
+  {
+   "q": "Does a bank transfer from a personal account work?",
+   "a": "The rule refers to your business account details. Use the account declared for the business."
+  }
+ ],
+ "related": [
+  {
+   "href": "/tax-consultant-pakistan/",
+   "cat": "Service",
+   "title": "Tax Consultant",
+   "desc": "Income tax, sales tax, withholding tax and notices."
+  },
+  {
+   "href": "/audit-services-pakistan/",
+   "cat": "Service",
+   "title": "Audit Services",
+   "desc": "Audit preparation and coordination with qualified audit firms."
+  },
+  {
+   "href": "/accounting-bookkeeping-services-pakistan/",
+   "cat": "Service",
+   "title": "Accounting & Bookkeeping",
+   "desc": "Outsourced bookkeeping, reconciliations and reports."
+  }
+ ],
+ "published": true
+}
