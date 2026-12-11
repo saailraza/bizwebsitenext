@@ -535,7 +535,7 @@ $("ml").onclick=function(){var b=$("ml"),m=$("cmsg"),t=b.dataset.t||(b.dataset.t
 if($("hp").value)return;
 if(!$("n").value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("e").value.trim())||!$("m").value.trim()){say("Please enter your name, a valid email and your message.",false);return}
 if(!/^https?:/.test(location.protocol)){say("Messages can be sent only from the live website.",false);return}
-var fd=new FormData();fd.append("name",$("n").value.trim());fd.append("email",$("e").value.trim());fd.append("phone",$("p").value.trim());fd.append("service",$("s").value);fd.append("message",$("m").value.trim());fd.append("_subject","New website enquiry – BIZEASE SOLUTIONS");fd.append("_captcha","false");fd.append("_template","table");
+var fd=new FormData();fd.append("name",$("n").value.trim());fd.append("email",$("e").value.trim());fd.append("phone",$("p").value.trim());fd.append("service",$("s").value);fd.append("message",$("m").value.trim());fd.append("_subject","New website enquiry – BIZEASE SOLUTIONS");fd.append("_captcha","false");fd.append("_template","table");fd.append("_honey","");
 b.disabled=true;b.textContent="Sending…";say("",true);
 fetch("https://formsubmit.co/info@bizeasesolutions.online",{method:"POST",body:fd,mode:"no-cors"}).then(function(){var fn=$("n").value.trim().split(/\s+/)[0];say("",true);okPop(fn,"contact");$("n").value=$("e").value=$("p").value=$("m").value=""}).catch(function(){say("We could not send your message. Please check your internet connection and try again.",false)}).then(function(){b.disabled=false;b.textContent=t})};
 (function(){var els=document.querySelectorAll("#home .c,#home h2,#home .band,#home .portal");els.forEach(function(e,i){e.classList.add("rv");e.style.transitionDelay=(i%4)*70+"ms"});

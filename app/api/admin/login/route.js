@@ -6,6 +6,13 @@ export const dynamic = 'force-dynamic';
 
 // slows down password guessing (per server instance; Vercel may run several)
 const tries = new Map();
+// second limit for the whole site, so a guesser who changes IP address is still slowed down
+let allFails = [];
+function globallyLimited() {
+  const now = Date.now();
+  allFails = allFails.filter((t) => now - t < 15 * 60 * 1000);
+  return allFails.length >= 40;
+}
 function limited(ip) {
   const now = Date.now();
   const rec = (tries.get(ip) || []).filter((t) => now - t < 15 * 60 * 1000);
@@ -24,10 +31,11 @@ export async function POST(req) {
     const host = req.headers.get('x-forwarded-host') || req.headers.get('host');
     if (!origin || new URL(origin).host !== host) throw new ApiError('Blocked: request did not come from the admin page.', 403);
     const ip = (req.headers.get('x-forwarded-for') || 'x').split(',')[0].trim();
-    if (limited(ip)) throw new ApiError('Too many attempts. Please wait 15 minutes and try again.', 429);
+    if (limited(ip) || globallyLimited()) throw new ApiError('Too many attempts. Please wait 15 minutes and try again.', 429);
     const body = await readBody(req, 2000);
     if (!(await checkPassword(body.password))) {
       note(ip);
+      allFails.push(Date.now());
       await new Promise((r) => setTimeout(r, 600));
       throw new ApiError('Wrong password.', 401);
     }

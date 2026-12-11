@@ -12,6 +12,10 @@ const csp = [
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "object-src 'none'",
+  "frame-src 'none'",
+  "worker-src 'self'",
+  "manifest-src 'self'",
+  "media-src 'self'",
   'upgrade-insecure-requests',
 ].join('; ');
 
@@ -21,6 +25,8 @@ const nextConfig = {
   // new value on every deploy, so browsers never run an old /legacy script with a new page
   env: { LEGACY_V: process.env.VERCEL_GIT_COMMIT_SHA || String(Date.now()) },
   poweredByHeader: false,
+  // never publish source maps: visitors get only the minified bundle
+  productionBrowserSourceMaps: false,
   reactStrictMode: true,
   // the admin API reads the service list from /content at run time
   outputFileTracingIncludes: { '/api/admin/landing': ['./content/landing.json'] },
@@ -54,10 +60,29 @@ const nextConfig = {
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'X-Frame-Options', value: 'DENY' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=(), interest-cohort=()' },
           { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
+          { key: 'X-Permitted-Cross-Domain-Policies', value: 'none' },
+          { key: 'Origin-Agent-Cluster', value: '?1' },
           // the strict policy is only for the live site; `npm run dev` needs eval for hot reload
           ...(process.env.NODE_ENV === 'production' ? [{ key: 'Content-Security-Policy', value: csp }] : []),
+        ],
+      },
+      {
+        // admin panel and its API: never cached, never indexed, never embedded or read by other sites
+        source: '/admin/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'no-store, max-age=0' },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' },
+          { key: 'Cross-Origin-Resource-Policy', value: 'same-origin' },
+        ],
+      },
+      {
+        source: '/api/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'no-store, max-age=0' },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
+          { key: 'Cross-Origin-Resource-Policy', value: 'same-origin' },
         ],
       },
       {
